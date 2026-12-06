@@ -16,6 +16,13 @@ Website tìm kiếm, đánh giá và đặt chỗ không gian học tập (tự 
 
 > Chi tiết phân tích bài toán, User Persona, điểm khác biệt và bảng phân công xem tại: [docs/week1-product-definition.md](docs/week1-product-definition.md)
 
+## Lộ trình 4 tuần
+
+- **Tuần 1 — Khởi động & Định hình sản phẩm *(Đã hoàn thành)*:** Chốt đề tài, phân tích bài toán, User Persona, tính năng cốt lõi và khởi tạo Git repo.
+- **Tuần 2 — Thiết kế luồng & Dữ liệu:** Phác thảo giao diện/bố cục màn hình chính & trang chức năng, vẽ luồng người dùng hoàn chỉnh và xác định cấu trúc dữ liệu từng màn hình.
+- **Tuần 3 — Phát triển tính năng & Demo bước đầu:** Dựng các trang tính năng cốt lõi, push code lên Git đúng hạn, demo ngắn và ghi nhận lỗi/rào cản kỹ thuật.
+- **Tuần 4 — Tích hợp, Kiểm thử & Hoàn thiện:** Hoàn thiện tính năng, ghép nối sản phẩm liền mạch, kiểm thử luồng sử dụng thực tế, sửa lỗi và chuẩn bị bản demo chỉn chu trên Git.
+
 ## Cấu trúc thư mục (Tuần 1)
 
 ```text
@@ -28,6 +35,6 @@ PRJ1/
 
 ## Quy ước Git & Thực hiện
 
-- **Thực hiện:** Cá nhân (`Dundeeptry`).
+- **Thực hiện:** Cá nhân (`Hồ Đặng Đăng Dương - 26665281`).
 - **Nhánh chính:** `main` (tách nhánh `docs/*`, `feat/*`, `fix/*` cho các đầu việc mới).
 - **Commit convention:** Conventional Commits (`docs:`, `feat:`, `fix:`, `chore:`).

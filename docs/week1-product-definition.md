@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Đề tài** | Đề tài 12 — Không gian học tập cho sinh viên |
 | **Tên sản phẩm** | **StudySpot** |
-| **Thực hiện** | Cá nhân (`Dundeeptry` — `[Họ và tên / MSSV]`) |
+| **Thực hiện** | Cá nhân — **Hồ Đặng Đăng Dương** (MSSV: `26665281`) |
 | **Nền tảng & Phạm vi** | Web Frontend (HTML-first — bài tập đánh giá kỹ năng HTML) |
 | **Giai đoạn** | Tuần 1: Khởi động & Định hình sản phẩm |
 
@@ -31,9 +31,6 @@
 ## 2. Định hình sản phẩm
 
 ### 2.1. Người dùng mục tiêu (User Personas)
-
-> [!NOTE]
-> Các số liệu ngân sách và thói quen dưới đây là giả định điển hình cho sinh viên đô thị. Phạm vi bài tập tập trung vào kỹ năng HTML phía sinh viên nên chưa xây dựng persona Chủ quán hay Admin.
 
 #### Persona 1: Sinh viên tự học / Ôn thi cá nhân
 - **Hồ sơ:** **Minh Anh** — 20 tuổi, sinh viên năm 2 tại thành phố lớn, ở trọ gần trường.
@@ -98,25 +95,18 @@ Các tính năng được thiết kế vừa sức cho **1 thành viên** thực
 | `booking.html` | **P0** | **Đặt bàn / Phòng học nhóm:** Form chọn địa điểm, loại chỗ (bàn cá nhân / phòng nhóm), ngày, khung giờ, số lượng người, thông tin liên hệ và ghi chú; kiểm tra hợp lệ ngay bằng HTML5. | `<form>`, `<fieldset>`, `<legend>`, `<select>`, `<input type="date/time/number/tel/email">`, `required`, `min`, `max` |
 | `saved.html` | **P1** | **Danh sách đã lưu & Lịch hẹn mẫu:** *(Mở rộng nếu còn thời gian)* Bảng tổng hợp các không gian đã đánh dấu yêu thích và các lịch đặt chỗ mẫu để tra cứu nhanh. | `<table>`, `<thead>`, `<tbody>`, thẻ trạng thái |
 
-### Giới hạn phạm vi (Out of Scope)
-Để bám sát mục tiêu bài tập HTML của mentor và tránh quá tải khi làm cá nhân, dự án **không** triển khai:
-- Backend, cơ sở dữ liệu thật và hệ thống đăng nhập/phân quyền Host hoặc Admin (dữ liệu hiển thị là dữ liệu mẫu tĩnh trên Frontend).
-- Cổng thanh toán trực tuyến thật (áp dụng mô hình đặt giữ chỗ trước — thanh toán tại quầy).
-- Cảm biến IoT đo độ ồn/chỗ trống tự động hoặc chat realtime.
-- Ứng dụng Mobile riêng (chỉ phát triển giao diện Web).
-
----
+> **Luồng sử dụng cốt lõi dự kiến (tiền đề cho Tuần 2):** `index.html` (Tìm kiếm & lọc) → `detail.html` (Xem chi tiết & đánh giá) → `booking.html` (Đặt giữ chỗ/phòng nhóm) → `saved.html` (Tra cứu mục đã lưu & lịch hẹn — P1).
 
 ## 4. Phân công vai trò (Cá nhân) & Quản lý Git
 
-### Ma trận tự quản lý công việc (1 thành viên — `Dundeeptry`)
+### Lộ trình & Ma trận vai trò cá nhân (4 tuần — `Hồ Đặng Đăng Dương`)
 
-| Vai trò kiêm nhiệm | Trách nhiệm chính | Đầu ra (Deliverable) | Giai đoạn |
+| Giai đoạn | Vai trò kiêm nhiệm | Công việc chính | Đầu ra (Deliverable) |
 | :--- | :--- | :--- | :--- |
-| **Product / BA** | Chốt đề tài, phân tích bài toán, xây dựng User Persona, xác định tính năng MVP và phạm vi. | `docs/week1-product-definition.md`, `README.md` | Tuần 1 |
-| **UI / Layout Designer** | Phác thảo bố cục (wireframe), luồng điều hướng giữa 4 trang và cấu trúc nội dung. | Sơ đồ luồng & bố cục các trang | Đầu Tuần 2 |
-| **Frontend Developer (HTML-first)** | Dựng cấu trúc HTML5 chuẩn ngữ nghĩa (semantic tags, table, form validation, accessibility cơ bản) và CSS/JS bổ trợ ở các tuần sau. | `index.html`, `detail.html`, `booking.html`, `saved.html` | Tuần 2–3 |
-| **QA & Git Maintainer** | Kiểm tra chuẩn HTML (W3C Validator), kiểm tra toàn bộ liên kết/form và duy trì lịch sử Git sạch sẽ. | Báo cáo kiểm tra & lịch sử commit rõ ràng | Xuyên suốt |
+| **Tuần 1** | **Product / BA & Git Maintainer** | Chốt đề tài 12, phân tích bài toán, xây dựng User Persona, liệt kê tính năng cốt lõi và khởi tạo Git repo. | `README.md`, `.gitignore`, `docs/week1-product-definition.md`, Git repo (`main`) |
+| **Tuần 2** | **UI / UX & Data Designer** | Phác thảo giao diện/bố cục màn hình chính & các trang chức năng, vẽ luồng người dùng hoàn chỉnh, xác định cấu trúc dữ liệu từng màn hình (trường thông tin, ô nhập liệu, trạng thái dữ liệu). | Wireframe các trang, sơ đồ User Flow, đặc tả cấu trúc dữ liệu màn hình |
+| **Tuần 3** | **Frontend Developer (HTML-first)** | Dựng các trang tính năng cốt lõi (`index.html`, `detail.html`, `booking.html`), push code lên Git đúng hạn, demo bước đầu và ghi nhận danh sách lỗi/rào cản kỹ thuật. | Mã nguồn HTML ban đầu, bản demo ngắn, danh sách lỗi/rào cản |
+| **Tuần 4** | **Integrator & QA** | Hoàn thiện toàn bộ tính năng cốt lõi, ghép nối thành sản phẩm liền mạch, kiểm thử toàn bộ luồng sử dụng thực tế (liên kết, HTML5 validation, W3C Validator), sửa lỗi và đẩy mã nguồn hoàn chỉnh lên Git. | Bản hoàn chỉnh trên Git, kết quả kiểm thử, bản demo chỉn chu |
 
 ### Quy ước sử dụng Git
 - **Nhánh chính:** `main` (chỉ chứa các mốc tài liệu hoặc mã nguồn đã kiểm tra ổn định).
