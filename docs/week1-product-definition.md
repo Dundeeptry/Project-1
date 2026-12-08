@@ -72,13 +72,19 @@
 
 ---
 
-### 2.3. Tính khả thi về công nghệ & nguồn dữ liệu
+### 2.3. Tính khả thi về công nghệ, nguồn dữ liệu & kiểm soát nội dung
 
 Để đảm bảo giải pháp khả thi 100% trên lý thuyết lẫn triển khai Web (loại bỏ các yêu cầu thiếu thực tế như đồng bộ lịch bàn với quán cà phê ngoài hay đo độ ồn realtime):
 - **Tập trung thuộc tính ổn định (ít thay đổi theo ngày):** Thông tin hiển thị là các dữ liệu ít biến động như vị trí gần trường, khoảng giá/buổi, giờ mở cửa, tình trạng ổ cắm, chất lượng Wi-Fi trung bình, có bàn nhóm hay không và khung giờ thường đông tham khảo.
 - **Nguồn dữ liệu ban đầu chủ động 100%:** Sinh viên thực hiện tự khảo sát thực tế **10–15 địa điểm** quanh trường (thư viện, khu tự học trong trường, quán cà phê học bài, co-study space) để làm dữ liệu gốc (lưu bằng JSON tĩnh ở giai đoạn Frontend).
 - **Cập nhật thông qua cộng đồng sinh viên:** Thay cho cảm biến IoT hay cổng quản lý phía chủ quán, thông tin được bổ sung/làm mới nhờ form đánh giá 4 tiêu chí và form đóng góp địa điểm (`contribute.html`).
 - **Công nghệ Web chuẩn, gọn:** Thuần HTML5 ngữ nghĩa + CSS (+ JS cơ bản cho lọc/hiển thị nếu áp dụng ở giai đoạn sau); không phụ thuộc API bên thứ ba, không cần cổng thanh toán hay vận hành đối tác.
+
+#### Cơ chế phòng chống đánh giá bôi nhọ ác ý (khả thi, không cần AI)
+1. **Chuẩn hóa biểu mẫu đánh giá:** Bắt buộc chấm **4 tiêu chí định lượng** + chọn thẻ mô tả khách quan có sẵn (ví dụ *"Ít ổ cắm"*, *"Nhạc lớn buổi tối"*), giới hạn độ dài nhận xét (`maxlength="300"`), và chỉ hiển thị điểm trung bình chính thức khi đạt từ **3 lượt đánh giá** trở lên (dưới mức này gắn nhãn *"Chưa đủ dữ liệu"*).
+2. **Hàng đợi chờ duyệt (`Pending` → `Approved`):** Bài đóng góp từ `contribute.html` và đánh giá có kèm chữ mặc định ở trạng thái `Pending`, được duyệt thủ công kết hợp danh sách từ khóa cấm cơ bản (phù hợp quy mô 10–30 địa điểm quanh trường).
+3. **Định danh email sinh viên & giới hạn tần suất *(khi mở rộng Backend)*:** Xác thực bằng email trường (`.edu.vn`), giới hạn **1 lượt đánh giá / tài khoản / địa điểm** (chỉ cho sửa bài cũ, không tạo bài mới để dìm điểm) kèm giới hạn số lượt gửi trong ngày.
+4. **Báo cáo vi phạm (`Report`) & tự động tạm ẩn:** Mỗi bình luận có nút báo cáo vi phạm (*Ngôn từ công kích / Sai sự thật / Spam*); khi vượt ngưỡng (từ **3 tài khoản khác nhau**), trạng thái tự chuyển sang `Flagged` (tạm ẩn chờ kiểm tra).
 
 ---
 
