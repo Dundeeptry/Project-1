@@ -16,7 +16,7 @@
 
 | Màn hình | Mức độ | Khu vực bố cục chính | Thẻ HTML5 trọng tâm |
 | :--- | :---: | :--- | :--- |
-| `index.html` | **P0** | Top spec bar, Navbar, Deep Pine Hero + thanh tìm kiếm, khối bộ lọc (3 mô hình không gian + 4 tiện ích/nhu cầu), lưới 6 thẻ `SpaceCard` (3×2), Footer. | `<header>`, `<nav>`, `<main>`, `<form>`, `<section>`, `<article>`, `<footer>` |
+| `index.html` | **P0** | Top spec bar, Navbar, Deep Pine Hero + thanh tìm kiếm, khối bộ lọc (3 mô hình không gian + thời gian hoạt động mở khuya/24/7 + 4 tiện ích/nhu cầu), lưới 6 thẻ `SpaceCard` (3×2), Footer. | `<header>`, `<nav>`, `<main>`, `<form>`, `<section>`, `<article>`, `<footer>` |
 | `detail.html` | **P0** | Breadcrumb, khối tổng quan Lớp 1 (`<figure>` + thông tin khảo sát gốc + Google Maps), 3 thẻ thông số nhanh, hộp nội quy yên tĩnh, bảng mô hình tính phí & giờ đông (`<table>`), Lớp 2 đánh giá 3 tiêu chí (`RatingBar` + review mẫu + Empty State `< 3`) và form gửi đánh giá. | `<figure>`, `<table>`, `<section>`, `<form>`, `<meter>`, `<fieldset>` |
 | `contribute.html` | **P0** | Tiêu đề, hộp tiêu chí duyệt đầu vào (loại quán cà phê thường), form 3 `<fieldset>` (thông tin cơ bản & 3 mô hình, xác nhận nội quy yên tĩnh + giá/tiện ích/dịch vụ đặc biệt, email SV & ghi chú giờ cao điểm). | `<form>`, `<fieldset>`, `<legend>`, `<select>`, `<input type="checkbox/url/time/number/email">`, `required`, `min`, `max`, `maxlength` |
 | `saved.html` | **P1** | Thanh tiêu đề + nút quay lại `index.html`, bảng so sánh 8 cột cho các địa điểm đã lưu, và thẻ minh họa Trạng thái rỗng (`Empty State`). | `<table>`, `<thead>`, `<tbody>`, `<section>` |
@@ -125,7 +125,8 @@ flowchart LR
 | `nearCampus` | `string` | Có | `"Cách ĐH Bách Khoa 600m"` |
 | `address` | `string` | Có | `"268 Lý Thường Kiệt, P.14, Q.10"` |
 | `googleMapsUrl` | `string (URL)` | Có | `"https://maps.google.com/?q=..."` |
-| `openHours` | `string` | Có | `"07:30 – 22:30"` |
+| `openHours` | `string` | Có | `"07:30 – 22:30"` *(hoặc `"24/7"`)* |
+| `openType` | `enum` | Có | `"regular"` \| `"late_night"` \| `"24h"` *(VD: `"24h"`)* |
 | `contact` | `string` | Có | `"0909 123 456"` |
 | `outletsLevel` | `enum` | Có | `"all_tables"` \| `"most_tables"` \| `"wall_only"` |
 | `specialPerks` | `string[]` | Không | `["Free ChatGPT Plus", "Nước lọc miễn phí", "Gửi xe free"]` |
@@ -163,6 +164,7 @@ flowchart LR
 - **Ô nhập liệu & Ràng buộc HTML5 (`<form>` tìm kiếm & lọc):**
   - `q` (`<input type="search">`, `maxlength="100"`): từ khóa tên quán, quận hoặc trường ĐH.
   - `model` (`<input type="radio">`): `all` | `study_hub` | `library` | `study_cafe`.
+  - `openType` (`<input type="radio">`): `all` | `late_night` *(mở khuya sau 22h)* | `24h` *(mở cửa 24/7)*.
   - `hasGroupZone` / `hasAllOutlets` / `hasSpecialPerks` / `maxPrice50k` (`<input type="checkbox">`).
   - `sort` (`<select>`): `rating_desc` | `price_asc` | `survey_newest`.
 - **Trạng thái dữ liệu:**
@@ -194,7 +196,8 @@ flowchart LR
   - `spaceModel` (`<select>`, `required`): bắt buộc chọn `study_hub` | `library` | `study_cafe`.
   - `address` (`<input type="text">`, `required`, `minlength="8"`, `maxlength="200"`).
   - `googleMapsUrl` (`<input type="url">`, `placeholder="https://maps.google.com/..."`).
-  - `openTime` & `closeTime` (`<input type="time">`, `required`).
+  - `openTime` & `closeTime` (`<input type="time">`, bắt buộc nếu không chọn mở 24/7).
+  - `isOpen24h` (`<input type="checkbox">`, tùy chọn — đánh dấu địa điểm mở cửa 24/7).
   - `confirmQuietPolicy` (`<input type="checkbox">`, **`required`**): bắt buộc tick xác nhận địa điểm có nội quy giữ yên tĩnh / tách khu học riêng.
   - `pricingModel` (`<select>`, `required`) & `pricePerSession` (`<input type="number">`, `min="0"`, `step="1000"`).
   - `outletsLevel` (`<select>`, `required`), `specialPerks` (`<input type="text">`, `maxlength="150"`), `groupSupport` (`<select>`, `required`).

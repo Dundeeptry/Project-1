@@ -9,7 +9,7 @@ Website **tra cứu và đánh giá** các **không gian học tập chuyên bi�
 
 ## Tính năng cốt lõi (MVP — HTML-first)
 
-- **`index.html` (`P0`):** Trang chủ, thanh tìm kiếm & bộ lọc theo mô hình không gian, khu học nhóm tách biệt, ổ cắm, dịch vụ đặc biệt (Free ChatGPT, nước lọc...), mức giá và danh sách điểm học đạt chuẩn.
+- **`index.html` (`P0`):** Trang chủ, thanh tìm kiếm & bộ lọc theo mô hình không gian, thời gian hoạt động (mở khuya / 24/7), khu học nhóm tách biệt, ổ cắm, dịch vụ đặc biệt (Free ChatGPT, nước lọc...), mức giá và danh sách điểm học đạt chuẩn.
 - **`detail.html` (`P0`):** Chi tiết địa điểm (thông số khảo sát gốc + nội quy yên tĩnh + dịch vụ đặc biệt), bảng giá theo mô hình tính phí (giờ/gói/miễn phí) & khung giờ thường đông, link Google Maps tham khảo, đánh giá 3 tiêu chí (Ổ cắm, Dịch vụ đặc biệt, Giá hợp lý) + trạng thái `< 3` review.
 - **`contribute.html` (`P0`):** Biểu mẫu đóng góp địa điểm đạt chuẩn mới (bắt buộc chọn mô hình & xác nhận có nội quy yên tĩnh, khai báo dịch vụ đặc biệt) với HTML5 validation (`url`, `time`, `number`, `email`, `required`, `min`, `max`).
 - **`saved.html` (`P1`):** Trang danh sách địa điểm đã lưu và bảng so sánh nhanh *(làm nếu dư thời gian)*.
