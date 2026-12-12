@@ -40,7 +40,7 @@
   - Review trên Google Maps/TikTok chủ yếu khen đồ uống hoặc góc chụp ảnh; nhiều quán cà phê được giới thiệu là "yên tĩnh" nhưng thực tế bị ồn ngay khi đông khách vì không có mô hình hay nội quy giữ im lặng.
   - Khó đối chiếu rõ chi phí giữa các mô hình (mua nước ngồi lâu vs Study Hub tính phí theo giờ/gói buổi), tình trạng ổ cắm, Wi-Fi và khung giờ thường đông.
 - **Mục tiêu (Goals):** Tìm nhanh trong 2 phút một **không gian học tập chuyên biệt** giữ được độ yên tĩnh bền vững (Study Hub mua thời gian, thư viện, Study Cafe tách khu), có **ổ cắm + Wi-Fi ổn định**, rõ **mô hình tính phí & khung giờ thường đông tham khảo**.
-- **Nhu cầu trên Web:** Bộ lọc theo **mô hình không gian & chính sách yên tĩnh** *(Study Hub / Thư viện / Cafe tách khu, Có ổ cắm, Wi-Fi tốt, Giá ≤ 50k)*, bảng mô hình giá/giờ mở cửa và phần đánh giá tách rõ 4 tiêu chí.
+- **Nhu cầu trên Web:** Bộ lọc theo **mô hình không gian & tiện ích học tập** *(Study Hub / Thư viện / Cafe tách khu, Có ổ cắm, Wi-Fi tốt, Giá ≤ 50k)*, bảng mô hình giá/giờ mở cửa và phần đánh giá tách rõ **3 tiêu chí** *(mức yên tĩnh cao đã được đảm bảo bởi nội quy của các mô hình được chọn)*.
 
 #### Persona 2: Sinh viên họp nhóm / Chạy đồ án
 - **Hồ sơ:** **Quốc Bảo** — 21 tuổi, sinh viên năm 3, thường làm nhóm trưởng các môn đồ án (nhóm **4–6 người**).
@@ -55,7 +55,7 @@
 
 | Persona | Luồng chính trên Web | Thành phần HTML nổi bật |
 | :--- | :--- | :--- |
-| **Minh Anh** (Tự học) | Tìm kiếm → Lọc mô hình & thuộc tính học tập → Xem chi tiết, nội quy, bảng giá & Review 4 tiêu chí | `<form>` bộ lọc mô hình/tiện ích, `<article>` danh sách địa điểm, `<table>` giá & giờ cao điểm |
+| **Minh Anh** (Tự học) | Tìm kiếm → Lọc mô hình & thuộc tính học tập → Xem chi tiết, nội quy, bảng giá & Review 3 tiêu chí | `<form>` bộ lọc mô hình/tiện ích, `<article>` danh sách địa điểm, `<table>` giá & giờ cao điểm |
 | **Quốc Bảo** (Học nhóm) | Lọc mô hình có khu nhóm tách biệt → Xem bảng giá theo giờ/gói & liên hệ → So sánh nhanh & Đóng góp | `<table>` bảng giá & so sánh, `<form>` đóng góp bắt buộc chọn mô hình (`contribute.html`) |
 
 ---
@@ -65,8 +65,8 @@
 | Điểm nghẽn thực tế | Giải pháp của StudySpot |
 | :--- | :--- |
 | Giới thiệu quán cà phê thường tạm vắng sẽ bị ồn khi đông người (tác dụng ngược) | **Chỉ tuyển chọn không gian có mô hình chuyên cho việc học** (Study Hub mua thời gian, thư viện, Study Cafe tách khu có nội quy yên tĩnh rõ ràng). |
-| Khó biết quán có yên tĩnh, đủ ổ cắm hay Wi-Fi mạnh không | Chuẩn hóa thông tin tiện ích học tập, **nội quy giữ yên tĩnh** và hệ thống đánh giá tách riêng **4 tiêu chí** (Độ yên tĩnh, Ổ cắm điện, Wi-Fi, Giá hợp lý). |
-| Mất công tìm kiếm giữa nhiều review đồ uống / "sống ảo" | Bộ lọc chuyên biệt theo **mô hình không gian** và nhu cầu học tập (tự học/khu nhóm tách biệt, khu vực, mức ồn, ổ cắm, Wi-Fi, khoảng giá). |
+| Khó biết quán có yên tĩnh, đủ ổ cắm hay Wi-Fi mạnh không | Chuẩn hóa thông tin tiện ích học tập, **nội quy giữ yên tĩnh** và hệ thống đánh giá tách riêng **3 tiêu chí** (Ổ cắm điện, Wi-Fi, Giá hợp lý) *(mức yên tĩnh cao đã được đảm bảo bằng tiêu chí chọn lọc mô hình)*. |
+| Mất công tìm kiếm giữa nhiều review đồ uống / "sống ảo" | Bộ lọc chuyên biệt theo **mô hình không gian** và nhu cầu học tập (khu học nhóm tách biệt, khu vực, ổ cắm, Wi-Fi, khoảng giá). |
 | Chi phí giữa mô hình mua thời gian và gọi nước khó đối chiếu | Hiển thị **bảng chi phí theo mô hình tính phí** (theo giờ / gói buổi / vé ngày / miễn phí), giờ mở cửa và **khung giờ thường đông tham khảo**. |
 | Giai đoạn đầu chưa có đánh giá cộng đồng hoặc thiếu địa điểm mới | Tách lớp **thông số khảo sát gốc** (dùng được ngay khi 0 review), hiển thị trạng thái rỗng trung thực (`< 3` review) và có form đóng góp (`contribute.html`). |
 
@@ -86,10 +86,10 @@
   - *Lớp 1 — Thông số khảo sát gốc:* vị trí, mô hình không gian, bảng giá theo giờ/gói, ổ cắm, Wi-Fi đo thực tế, nội quy yên tĩnh và khung giờ thường đông (gắn nhãn *"Khảo sát thực tế — Cập nhật tháng XX/2026"*).
   - *Lớp 2 — Đánh giá cộng đồng:* tích lũy dần theo thời gian.
 - **Trạng thái rỗng trung thực (Empty State):** Địa điểm có dưới **3 lượt đánh giá** hiển thị nhãn *"Chưa đủ đánh giá cộng đồng"* (không bịa review ảo, không hiện `0/5` sao gây hiểu nhầm) kèm nút kêu gọi gửi đánh giá đầu tiên.
-- **Thu thập đánh giá mồi thật & đối chiếu ngoài:** Mời **20–30 sinh viên cùng lớp / CLB** chấm 4 tiêu chí cho 8–12 địa điểm đã khảo sát, đồng thời gắn liên kết *"Xem thêm vị trí & nhận xét trên Google Maps"* trên `detail.html`.
+- **Thu thập đánh giá mồi thật & đối chiếu ngoài:** Mời **20–30 sinh viên cùng lớp / CLB** chấm 3 tiêu chí cho 8–12 địa điểm đã khảo sát, đồng thời gắn liên kết *"Xem thêm vị trí & nhận xét trên Google Maps"* trên `detail.html`.
 
 #### C. Cơ chế phòng chống đánh giá bôi nhọ ác ý (khả thi, không cần AI)
-1. **Chuẩn hóa biểu mẫu đánh giá:** Bắt buộc chấm **4 tiêu chí định lượng** + chọn thẻ mô tả khách quan có sẵn (ví dụ *"Ít ổ cắm"*, *"Tách khu rõ ràng"*), giới hạn độ dài nhận xét (`maxlength="300"`), và chỉ hiển thị điểm trung bình chính thức khi đạt từ **3 lượt đánh giá** trở lên.
+1. **Chuẩn hóa biểu mẫu đánh giá:** Bắt buộc chấm **3 tiêu chí định lượng** (Ổ cắm điện, Wi-Fi, Giá hợp lý) + chọn thẻ mô tả khách quan có sẵn (ví dụ *"Ít ổ cắm"*, *"Tách khu rõ ràng"*), giới hạn độ dài nhận xét (`maxlength="300"`), và chỉ hiển thị điểm trung bình chính thức khi đạt từ **3 lượt đánh giá** trở lên.
 2. **Hàng đợi chờ duyệt (`Pending` → `Approved`):** Bài đóng góp từ `contribute.html` (bắt buộc chọn mô hình không gian & xác nhận có nội quy yên tĩnh) và đánh giá có kèm chữ mặc định ở trạng thái `Pending`, được duyệt thủ công kết hợp danh sách từ khóa cấm cơ bản.
 3. **Định danh email sinh viên & giới hạn tần suất *(khi mở rộng Backend)*:** Xác thực bằng email trường (`.edu.vn`), giới hạn **1 lượt đánh giá / tài khoản / địa điểm** (chỉ cho sửa bài cũ, không tạo bài mới để dìm điểm) kèm giới hạn số lượt gửi trong ngày.
 4. **Báo cáo vi phạm (`Report`) & tự động tạm ẩn:** Mỗi bình luận có nút báo cáo vi phạm (*Ngôn từ công kích / Sai sự thật / Spam*); khi vượt ngưỡng (từ **3 tài khoản khác nhau**), trạng thái tự chuyển sang `Flagged` (tạm ẩn chờ kiểm tra).
@@ -101,9 +101,9 @@
 | Tiêu chí so sánh | **StudySpot** | Google Maps | Review Facebook / TikTok | Hỏi bạn bè / Tự đi thử |
 | :--- | :--- | :--- | :--- | :--- |
 | **Chọn lọc mô hình bền vững độ yên tĩnh** | Chỉ chọn Study Hub, Thư viện, Study Cafe tách khu (loại quán thường dễ ồn khi đông) | Trộn lẫn mọi quán cà phê bán nước | Thường review quán vắng tạm thời, dễ phản tác dụng khi đông | Phụ thuộc trải nghiệm tại thời điểm đi |
-| **Bộ lọc tiêu chí & mô hình học tập** | Có (lọc mô hình, khu nhóm tách biệt, độ ồn, ổ cắm, Wi-Fi, giá) | Không (chỉ lọc giờ mở cửa, đánh giá chung) | Không (tìm rời rạc theo từ khóa/video) | Không |
+| **Bộ lọc tiêu chí & mô hình học tập** | Có (lọc mô hình, khu nhóm tách biệt, ổ cắm, Wi-Fi, giá) | Không (chỉ lọc giờ mở cửa, đánh giá chung) | Không (tìm rời rạc theo từ khóa/video) | Không |
 | **Minh bạch mô hình giá & nội quy yên tĩnh** | Bảng giá theo giờ/gói buổi, nội quy & khung giờ thường đông rõ ràng | Chỉ có khoảng giá chung, thiếu quy định học tập | Thường không ghi rõ giá gói hay nội quy | Mất công tự tới hoặc hỏi trực tiếp |
-| **Tính nhất quán của đánh giá** | Tách dữ liệu khảo sát gốc + chấm điểm theo 4 tiêu chí học tập | Chấm sao chung chung (dịch vụ, đồ ăn) | Cảm tính, khó đối chiếu giữa các điểm | Không có hệ thống lưu trữ/đối chiếu |
+| **Tính nhất quán của đánh giá** | Tách dữ liệu khảo sát gốc + chấm điểm theo 3 tiêu chí học tập | Chấm sao chung chung (dịch vụ, đồ ăn) | Cảm tính, khó đối chiếu giữa các điểm | Không có hệ thống lưu trữ/đối chiếu |
 | **Đóng góp & kiểm soát đầu vào** | Có form chuẩn hóa (bắt buộc xác nhận mô hình & nội quy) + duyệt `Pending` | Đánh giá tự do, không theo cấu trúc học tập | Bài đăng nhanh bị trôi, khó kiểm chứng | Không chia sẻ được rộng rãi |
 
 ---
@@ -114,14 +114,14 @@ Các tính năng được thiết kế vừa sức cho **1 thành viên** thực
 
 | Trang HTML | Mức độ | Tính năng & Mô tả ngắn | Thành phần HTML5 trọng tâm |
 | :--- | :---: | :--- | :--- |
-| `index.html` | **P0** | **Trang chủ, Tìm kiếm & Bộ lọc:** Giới thiệu nhanh StudySpot, thanh tìm kiếm + bộ lọc **mô hình không gian** (Study Hub mua thời gian / Thư viện / Study Cafe tách khu), **chính sách yên tĩnh** (tách khu tự học/học nhóm), ổ cắm, Wi-Fi, mức giá và danh sách địa điểm đạt chuẩn. | `<header>`, `<nav>`, `<main>`, `<form>`, `<section>`, `<article>` |
-| `detail.html` | **P0** | **Chi tiết địa điểm & Đánh giá 4 tiêu chí:** Hiển thị lớp thông số khảo sát gốc (mô hình, địa chỉ/liên hệ, giờ mở cửa, **nội quy yên tĩnh & tách khu**), bảng giá theo **mô hình tính phí** (giờ/gói/miễn phí) & khung giờ thường đông, link Google Maps tham khảo, trạng thái rỗng trung thực (`< 3` review) và form đánh giá 4 tiêu chí. | `<figure>`, `<table>`, `<section>`, `<form>`, `<meter>` / trạng thái dữ liệu |
+| `index.html` | **P0** | **Trang chủ, Tìm kiếm & Bộ lọc:** Giới thiệu nhanh StudySpot, thanh tìm kiếm + bộ lọc **mô hình không gian** (Study Hub mua thời gian / Thư viện / Study Cafe tách khu), **nhu cầu & tiện ích** (khu học nhóm tách biệt, ổ cắm, Wi-Fi, mức giá) và danh sách địa điểm đạt chuẩn. | `<header>`, `<nav>`, `<main>`, `<form>`, `<section>`, `<article>` |
+| `detail.html` | **P0** | **Chi tiết địa điểm & Đánh giá 3 tiêu chí:** Hiển thị lớp thông số khảo sát gốc (mô hình, địa chỉ/liên hệ, giờ mở cửa, **nội quy yên tĩnh & tách khu**), bảng giá theo **mô hình tính phí** (giờ/gói/miễn phí) & khung giờ thường đông, link Google Maps tham khảo, trạng thái rỗng trung thực (`< 3` review) và form đánh giá 3 tiêu chí. | `<figure>`, `<table>`, `<section>`, `<form>`, `<meter>` / trạng thái dữ liệu |
 | `contribute.html` | **P0** | **Đóng góp địa điểm / Cập nhật thông tin:** Form chuẩn hóa **bắt buộc chọn Mô hình không gian** và **xác nhận có nội quy giữ yên tĩnh / tách khu học riêng** để loại quán cà phê thông thường ngay từ khâu duyệt `Pending`, kèm các trường địa chỉ, giá theo giờ/gói, ổ cắm, Wi-Fi, giờ mở cửa với HTML5 validation. | `<form>`, `<fieldset>`, `<legend>`, `<select>`, `<input type="checkbox/text/url/time/number/email">`, `required`, `min`, `max` |
 | `saved.html` | **P1** | **Danh sách đã lưu & So sánh nhanh:** *(Mở rộng nếu còn thời gian)* Bảng tổng hợp các địa điểm đã lưu để đối chiếu nhanh mô hình, giá theo giờ/gói, ổ cắm, Wi-Fi, khu nhóm tách biệt và giờ mở cửa. | `<table>`, `<thead>`, `<tbody>`, thẻ trạng thái |
 
 **Các phần chủ động lược bỏ để đảm bảo tính khả thi:** Không liệt kê quán cà phê bán nước thông thường; không làm đặt bàn/đặt phòng trực tiếp qua hệ thống; không làm chỉ số độ đông/tiếng ồn realtime (tránh giả định IoT); không làm thanh toán trực tuyến hay phân quyền Host/Admin.
 
-> **Luồng sử dụng cốt lõi dự kiến (tiền đề cho Tuần 2):** `index.html` (Tìm kiếm & lọc theo mô hình/tiện ích) → `detail.html` (Xem thông số khảo sát gốc, bảng giá/nội quy & đánh giá 4 tiêu chí) → `contribute.html` (Đóng góp điểm học đạt chuẩn mới) và `saved.html` (Lưu & so sánh nhanh — P1).
+> **Luồng sử dụng cốt lõi dự kiến (tiền đề cho Tuần 2):** `index.html` (Tìm kiếm & lọc theo mô hình/tiện ích) → `detail.html` (Xem thông số khảo sát gốc, bảng giá/nội quy & đánh giá 3 tiêu chí) → `contribute.html` (Đóng góp điểm học đạt chuẩn mới) và `saved.html` (Lưu & so sánh nhanh — P1).
 
 ---
 
