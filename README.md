@@ -14,23 +14,26 @@ Website **tra cứu và đánh giá** các **không gian học tập chuyên bi�
 - **`contribute.html` (`P0`):** Biểu mẫu đóng góp địa điểm đạt chuẩn mới (bắt buộc chọn mô hình & xác nhận có nội quy yên tĩnh, khai báo dịch vụ đặc biệt) với HTML5 validation (`url`, `time`, `number`, `email`, `required`, `min`, `max`).
 - **`saved.html` (`P1`):** Trang danh sách địa điểm đã lưu và bảng so sánh nhanh *(làm nếu dư thời gian)*.
 
-> Chi tiết phân tích bài toán, User Persona, tiêu chí tuyển chọn mô hình, Cold-Start, chống bôi nhọ và bảng phân công xem tại: [docs/week1-product-definition.md](docs/week1-product-definition.md)
+> Chi tiết phân tích bài toán, User Persona, tiêu chí tuyển chọn mô hình, Cold-Start, chống bôi nhọ và bảng phân công xem tại:
+> - **Tuần 1:** [docs/week1-product-definition.md](docs/week1-product-definition.md)
+> - **Tuần 2 (User Flow & Đặc tả dữ liệu):** [docs/week2-flow-and-data.md](docs/week2-flow-and-data.md) · [Figma Layout](https://www.figma.com/design/lYm11OwNZLNXj7pkbcLMKZ) · [FigJam User Flow](https://www.figma.com/board/e5gLnBhz21csBh9yihNhK7)
 
 ## Lộ trình 4 tuần
 
 - **Tuần 1 — Khởi động & Định hình sản phẩm *(Đã hoàn thành)*:** Chốt đề tài theo mô hình không gian học tập khả thi, phân tích bài toán, User Persona, tính năng cốt lõi và khởi tạo Git repo.
-- **Tuần 2 — Thiết kế luồng & Dữ liệu:** Phác thảo giao diện/bố cục màn hình chính & trang chức năng, vẽ luồng người dùng hoàn chỉnh và xác định cấu trúc dữ liệu từng màn hình (gồm trạng thái `Empty / Pending / Approved / Flagged`).
+- **Tuần 2 — Thiết kế luồng & Dữ liệu *(Đã hoàn thành)*:** Phác thảo giao diện 4 trang trên Figma, vẽ luồng người dùng hoàn chỉnh trên FigJam và đặc tả cấu trúc dữ liệu từng màn hình (gồm trạng thái `Empty / Pending / Approved / Flagged`).
 - **Tuần 3 — Phát triển tính năng & Demo bước đầu:** Dựng các trang tính năng cốt lõi (`index.html`, `detail.html`, `contribute.html`), push code lên Git đúng hạn, demo ngắn và ghi nhận lỗi/rào cản kỹ thuật.
 - **Tuần 4 — Tích hợp, Kiểm thử & Hoàn thiện:** Hoàn thiện tính năng, ghép nối sản phẩm liền mạch, kiểm thử luồng sử dụng thực tế, sửa lỗi và chuẩn bị bản demo chỉn chu trên Git.
 
-## Cấu trúc thư mục (Tuần 1)
+## Cấu trúc thư mục (Tuần 2)
 
 ```text
 PRJ1/
 ├── .gitignore
 ├── README.md
 └── docs/
-    └── week1-product-definition.md
+    ├── week1-product-definition.md
+    └── week2-flow-and-data.md
 ```
 
 ## Quy ước Git & Thực hiện
