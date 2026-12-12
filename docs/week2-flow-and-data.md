@@ -132,7 +132,8 @@ flowchart LR
 | `groupSupport` | `boolean` | Có | `true` (Có phòng/khu thảo luận tách biệt) |
 | `groupCapacity` | `string` | Không | `"4–8 người"` |
 | `quietPolicy` | `string` | Có | `"Tầng 2 cấm nói chuyện; tầng 1 phòng nhóm cách âm"` |
-| `pricingPackages` | `Array<PricingRow>` | Có | `[{ package, priceVnd, stayRule, peakHours }]` |
+| `pricingPackages` | `Array<PricingRow>` | Có | `[{ package, priceVnd, packageNote }]` *(chỉ ghi đặc điểm riêng của gói)* |
+| `peakHoursNote` | `string` | Không | `"14:00 – 17:30 & 18:30 – 21:00 (mùa thi)"` *(thông tin chung của quán)* |
 | `minSessionPriceVnd` | `number` | Có | `45000` (`0` nếu miễn phí) |
 | `surveyUpdatedAt` | `string (YYYY-MM)` | Có | `"2026-12"` |
 | `status` | `enum` | Có | `"approved"` \| `"pending"` \| `"rejected"` |
@@ -171,7 +172,7 @@ flowchart LR
 
 #### Màn hình 2: `detail.html` — Chi tiết địa điểm & Đánh giá 3 tiêu chí (`P0`)
 - **Trường thông tin hiển thị:**
-  - *Lớp 1 (Khảo sát gốc):* Breadcrumb mô hình, nhãn `"Khảo sát thực tế — Cập nhật surveyUpdatedAt"`, ảnh `<figure>`, tên, địa chỉ, giờ mở cửa, liên hệ quán, nút `Lưu so sánh`, link `googleMapsUrl`, 3 thẻ thông số nhanh (`Ổ cắm điện`, `Dịch vụ đặc biệt`, `Hỗ trợ học nhóm`), hộp `quietPolicy`, và bảng `pricingPackages` (`Gói/Loại chỗ`, `Mức giá`, `Quy định ngồi lâu`, `Khung giờ thường đông tham khảo`).
+  - *Lớp 1 (Khảo sát gốc):* Breadcrumb mô hình, nhãn `"Khảo sát thực tế — Cập nhật surveyUpdatedAt"`, ảnh `<figure>`, tên, địa chỉ, giờ mở cửa, liên hệ quán, nút `Lưu so sánh`, link `googleMapsUrl`, 3 thẻ thông số nhanh (`Ổ cắm điện`, `Dịch vụ đặc biệt` chung cho mọi gói, `Hỗ trợ học nhóm`), hộp `quietPolicy`, dòng ghi chú chung `peakHoursNote` + dịch vụ miễn phí chung, và bảng 3 cột `pricingPackages` (`Gói / Loại chỗ ngồi`, `Mức giá tham khảo`, `Đặc điểm & Lưu ý của gói`).
   - *Lớp 2 (Đánh giá cộng đồng):* 3 thanh `RatingBar` (`Ổ cắm điện`, `Dịch vụ đặc biệt`, `Giá hợp lý`), danh sách đánh giá đã `approved` (tác giả, điểm, nội dung, thẻ khách quan, nút `Báo cáo vi phạm`).
 - **Ô nhập liệu & Ràng buộc HTML5 (`<form>` gửi đánh giá):**
   - `scoreOutlets` (`<select>`, `required`, `1..5`): Ổ cắm điện.
