@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đóng góp địa điểm đạt chuẩn — StudySpot</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>
+          StudySpot
+          <span class="brand-sub">Không gian học tập chuyên biệt cho sinh viên</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a class="nav-link" href="./index.html">Trang chủ</a>
+        <a class="nav-link" href="./saved.html">
+          Đã lưu
+          <span class="nav-badge">3</span>
+        </a>
+        <a class="nav-cta" href="./contribute.html" aria-current="page">Đóng góp địa điểm</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-content">
+    <div class="container container-narrow">
+      <div class="page-header">
+        <h1>Đóng góp địa điểm học tập đạt chuẩn mới</h1>
+        <p>Chia sẻ Study Hub, Thư viện hoặc Study Cafe mới quanh cụm trường của bạn. Mọi đề xuất sẽ đi qua hàng đợi duyệt Pending để đảm bảo đúng tiêu chí yên tĩnh.</p>
+      </div>
+
+      <aside class="curation-callout" aria-label="Tiêu chí duyệt đầu vào">
+        <h2>Tiêu chí duyệt đầu vào</h2>
+        <p>StudySpot không tiếp nhận quán cà phê bán nước thông thường (chỉ tạm vắng nên sẽ ồn khi đông khách). Địa điểm gửi lên phải thuộc 1 trong 3 mô hình chuyên biệt cho việc học và có nội quy giữ yên tĩnh rõ ràng.</p>
+      </aside>
+
+      <section id="pending-confirm" class="pending-banner" aria-live="polite">
+        <h2>Đã ghi nhận đề xuất ở trạng thái Pending (Chờ kiểm duyệt)</h2>
+        <p>Biểu mẫu đã vượt qua bước kiểm tra HTML5 và xác nhận tiêu chí mô hình giữ yên tĩnh. Ở bản Tuần 3 HTML/CSS tĩnh, dữ liệu đề xuất được xác nhận ngay tại trình duyệt và chờ kiểm duyệt trước khi đưa vào danh sách công khai.</p>
+        <a class="btn btn-sm btn-primary" href="./index.html">Quay về trang chủ</a>
+      </section>
+
+      <form id="contribute-form" class="form-card" action="#pending-confirm" method="get">
+        <fieldset>
+          <legend>1. Thông tin cơ bản &amp; Mô hình không gian</legend>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="contrib-name">Tên địa điểm *</label>
+              <input
+                id="contrib-name"
+                name="name"
+                type="text"
+                required
+                minlength="3"
+                maxlength="120"
+                placeholder="VD: Way Station Hub — Cơ sở Q.10"
+              >
+            </div>
+            <div class="field">
+              <label for="contrib-model">Mô hình không gian *</label>
+              <select id="contrib-model" name="spaceModel" required>
+                <option value="">-- Chọn 1 trong 3 mô hình --</option>
+                <option value="study_hub">Study Hub / Co-study Space (Mua thời gian)</option>
+                <option value="library">Thư viện công lập / Đại học</option>
+                <option value="study_cafe">Study Cafe có khu yên tĩnh tách biệt</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="contrib-address">Địa chỉ chi tiết *</label>
+            <input
+              id="contrib-address"
+              name="address"
+              type="text"
+              required
+              minlength="8"
+              maxlength="200"
+              placeholder="Số nhà, đường, quận, gần trường đại học nào..."
+            >
+          </div>
+
+          <div class="form-grid-3">
+            <div class="field">
+              <label for="contrib-maps">Link Google Maps</label>
+              <input
+                id="contrib-maps"
+                name="googleMapsUrl"
+                type="url"
+                placeholder="https://maps.google.com/..."
+              >
+            </div>
+            <div class="field">
+              <label for="contrib-open">Giờ mở cửa (không bắt buộc nếu mở 24/7)</label>
+              <input id="contrib-open" name="openTime" type="time" value="07:30">
+            </div>
+            <div class="field">
+              <label for="contrib-close">Giờ đóng cửa (không bắt buộc nếu mở 24/7)</label>
+              <input id="contrib-close" name="closeTime" type="time" value="22:30">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="contrib-website">Website / Fanpage chính thức của quán (tùy chọn)</label>
+            <input
+              id="contrib-website"
+              name="websiteUrl"
+              type="url"
+              placeholder="https://waystationhub.vn hoặc https://facebook.com/..."
+            >
+          </div>
+
+          <label class="checkbox-box" for="contrib-24h">
+            <input id="contrib-24h" name="isOpen24h" type="checkbox">
+            <span>Địa điểm mở cửa 24/7 (nếu chọn, không bắt buộc nhập khung giờ đóng/mở)</span>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Xác nhận tiêu chí yên tĩnh, Giá &amp; Dịch vụ đặc biệt</legend>
+
+          <label class="checkbox-box required-box" for="contrib-quiet">
+            <input id="contrib-quiet" name="confirmQuietPolicy" type="checkbox" required>
+            <span>Tôi xác nhận địa điểm có nội quy giữ yên tĩnh hoặc khu học tập tách biệt *</span>
+          </label>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="contrib-pricing-model">Mô hình tính phí *</label>
+              <select id="contrib-pricing-model" name="pricingModel" required>
+                <option value="">-- Chọn mô hình tính phí --</option>
+                <option value="session_pack">Theo giờ / Gói buổi (4 tiếng)</option>
+                <option value="drink_entry">Mua 1 đồ uống vào khu tự học</option>
+                <option value="free_library">Miễn phí (Thư viện / Khu tự học)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="contrib-price">Giá tham khảo / buổi (VNĐ)</label>
+              <input
+                id="contrib-price"
+                name="pricePerSession"
+                type="number"
+                min="0"
+                step="1000"
+                value="45000"
+              >
+            </div>
+          </div>
+
+          <div class="form-grid-3">
+            <div class="field">
+              <label for="contrib-outlets">Tình trạng ổ cắm điện *</label>
+              <select id="contrib-outlets" name="outletsLevel" required>
+                <option value="">-- Chọn mức ổ cắm --</option>
+                <option value="all_tables">Mọi bàn đều có ổ cắm</option>
+                <option value="most_tables">Đa số bàn có ổ cắm</option>
+                <option value="wall_only">Ổ cắm theo vách tường</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="contrib-perks">Dịch vụ đặc biệt đi kèm</label>
+              <input
+                id="contrib-perks"
+                name="specialPerks"
+                type="text"
+                maxlength="150"
+                placeholder="VD: Free ChatGPT, nước lọc..."
+              >
+            </div>
+            <div class="field">
+              <label for="contrib-group">Hỗ trợ học nhóm *</label>
+              <select id="contrib-group" name="groupSupport" required>
+                <option value="">-- Chọn mức hỗ trợ --</option>
+                <option value="true">Có phòng/khu tách biệt</option>
+                <option value="false">Chỉ tự học cá nhân</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Thông tin người đóng góp &amp; Khung giờ thường đông</legend>
+
+          <div class="field">
+            <label for="contrib-email">Email sinh viên (ưu tiên .edu.vn)</label>
+            <input
+              id="contrib-email"
+              name="contributorEmail"
+              type="email"
+              placeholder="duong.26665281@student.edu.vn"
+            >
+          </div>
+
+          <div class="field">
+            <label for="contrib-notes">Ghi chú nội quy &amp; khung giờ thường đông tham khảo (tối đa 300 ký tự)</label>
+            <textarea
+              id="contrib-notes"
+              name="peakNotes"
+              rows="3"
+              maxlength="300"
+              placeholder="VD: Tầng 2 cấm nói chuyện; thường đông khung 14:00–17:30 mùa thi..."
+            ></textarea>
+          </div>
+        </fieldset>
+
+        <div class="form-submit-row">
+          <p class="form-hint">Trạng thái mặc định sau khi gửi: <strong>Pending (Chờ kiểm duyệt)</strong></p>
+          <div class="form-btns">
+            <button class="btn btn-secondary" type="reset">Đặt lại biểu mẫu</button>
+            <button class="btn btn-primary" type="submit">Gửi đề xuất (Chờ duyệt)</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>StudySpot</strong> · Đề tài 12 — Không gian học tập cho sinh viên (Tuần 3 MVP)</p>
+      <p>Thực hiện: Hồ Đặng Đăng Dương (`26665281`) · HTML5 + CSS3 thuần (Không dùng JavaScript)</p>
+    </div>
+  </footer>
+</body>
+</html>

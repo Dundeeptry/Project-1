@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Minh họa Study Cafe tách khu yên tĩnh">
+  <rect width="800" height="480" fill="#FDF3E7"/>
+  <rect x="0" y="345" width="800" height="135" fill="#E6E3DB"/>
+  <rect x="75" y="75" width="650" height="270" rx="16" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+  <line x1="400" y1="75" x2="400" y2="345" stroke="#1B5E4A" stroke-width="4" stroke-dasharray="10 8"/>
+  <rect x="105" y="105" width="265" height="36" rx="8" fill="#E8F3EC"/>
+  <text x="125" y="129" font-family="sans-serif" font-size="16" font-weight="700" fill="#154234">KHU YÊN TĨNH TÁCH BIỆT</text>
+  <rect x="430" y="105" width="265" height="36" rx="8" fill="#FDF3E7"/>
+  <text x="455" y="129" font-family="sans-serif" font-size="16" font-weight="700" fill="#C2652E">KHU THẢO LUẬN NHÓM</text>
+  <rect x="135" y="235" width="205" height="14" rx="4" fill="#154234"/>
+  <rect x="175" y="185" width="90" height="50" rx="6" fill="#1B5E4A"/>
+  <rect x="285" y="210" width="30" height="25" rx="4" fill="#C2652E"/>
+  <line x1="165" y1="249" x2="165" y2="315" stroke="#154234" stroke-width="8"/>
+  <line x1="310" y1="249" x2="310" y2="315" stroke="#154234" stroke-width="8"/>
+  <ellipse cx="562" cy="242" rx="95" ry="16" fill="#C2652E"/>
+  <rect x="554" y="256" width="16" height="60" fill="#57534E"/>
+  <rect x="520" y="312" width="84" height="10" rx="5" fill="#57534E"/>
+  <circle cx="490" cy="195" r="22" fill="#E8F3EC" stroke="#246A4D" stroke-width="3"/>
+  <circle cx="635" cy="195" r="22" fill="#E8F3EC" stroke="#246A4D" stroke-width="3"/>
+</svg>

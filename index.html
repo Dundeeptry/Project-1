@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudySpot — Tra cứu không gian học tập yên tĩnh cho sinh viên</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>
+          StudySpot
+          <span class="brand-sub">Không gian học tập chuyên biệt cho sinh viên</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a class="nav-link" href="./index.html" aria-current="page">Trang chủ</a>
+        <a class="nav-link" href="./saved.html">
+          Đã lưu
+          <span class="nav-badge">3</span>
+        </a>
+        <a class="nav-cta" href="./contribute.html">Đóng góp địa điểm</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Tìm kiếm nhanh">
+    <div class="container">
+      <span class="hero-badge">Chỉ tuyển chọn 3 mô hình giữ yên tĩnh bền vững · Không quán cafe thường</span>
+      <h1>Tìm không gian học tập yên tĩnh</h1>
+      <p class="hero-desc">
+        Tổng hợp &amp; đối chiếu minh bạch các Study Hub mua thời gian, Thư viện công lập/ĐH và Study Cafe có khu yên tĩnh tách biệt. Dữ liệu khảo sát thực tế ổ cắm, dịch vụ đặc biệt (Free ChatGPT, nước lọc...) và mô hình tính phí.
+      </p>
+      <form class="search-form" role="search" action="#catalog" method="get">
+        <label class="sr-only" for="search-input">Tìm theo tên địa điểm, quận hoặc gần trường đại học</label>
+        <input
+          id="search-input"
+          class="search-input"
+          type="search"
+          name="q"
+          maxlength="100"
+          placeholder="Tìm theo tên địa điểm, quận hoặc gần trường đại học (VD: Way Station, Quận 10, Bách Khoa)..."
+        >
+        <button class="btn btn-primary btn-lg" type="submit">Tìm kiếm ngay</button>
+      </form>
+    </div>
+  </section>
+
+  <main id="main-content" class="main-content">
+    <div id="catalog" class="container catalog-scope">
+      <section class="filter-panel" aria-label="Bộ lọc không gian học tập">
+        <form id="filter-form">
+          <div class="filter-row">
+            <span class="filter-label">Mô hình không gian:</span>
+            <div class="pill-group" role="radiogroup" aria-label="Mô hình không gian">
+              <label class="pill-option" for="f-model-all">
+                <input id="f-model-all" type="radio" name="model" value="all" checked>
+                <span>Tất cả (8)</span>
+              </label>
+              <label class="pill-option" for="f-model-hub">
+                <input id="f-model-hub" type="radio" name="model" value="study_hub">
+                <span>Study Hub · Mua thời gian</span>
+              </label>
+              <label class="pill-option" for="f-model-lib">
+                <input id="f-model-lib" type="radio" name="model" value="library">
+                <span>Thư viện / Khu tự học</span>
+              </label>
+              <label class="pill-option" for="f-model-cafe">
+                <input id="f-model-cafe" type="radio" name="model" value="study_cafe">
+                <span>Study Cafe tách khu yên tĩnh</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">Thời gian hoạt động:</span>
+            <div class="pill-group" role="radiogroup" aria-label="Thời gian hoạt động">
+              <label class="pill-option" for="f-open-all">
+                <input id="f-open-all" type="radio" name="openType" value="all" checked>
+                <span>Tất cả</span>
+              </label>
+              <label class="pill-option" for="f-open-late">
+                <input id="f-open-late" type="radio" name="openType" value="late_night">
+                <span>Mở khuya (sau 22h)</span>
+              </label>
+              <label class="pill-option" for="f-open-24h">
+                <input id="f-open-24h" type="radio" name="openType" value="24h">
+                <span>Mở cửa 24/7</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">Nhu cầu &amp; Tiện ích:</span>
+            <div class="pill-group">
+              <label class="pill-option chip-check" for="f-group">
+                <input id="f-group" type="checkbox" name="hasGroupZone">
+                <span>Khu học nhóm tách biệt</span>
+              </label>
+              <label class="pill-option chip-check" for="f-outlets">
+                <input id="f-outlets" type="checkbox" name="hasAllOutlets">
+                <span>Nhiều ổ cắm</span>
+              </label>
+              <label class="pill-option chip-check" for="f-perks">
+                <input id="f-perks" type="checkbox" name="hasSpecialPerks">
+                <span>Có dịch vụ đặc biệt</span>
+              </label>
+              <label class="pill-option chip-check" for="f-budget">
+                <input id="f-budget" type="checkbox" name="maxPrice50k">
+                <span>Giá &le; 50k/buổi</span>
+              </label>
+            </div>
+            <div class="filter-actions">
+              <span class="filter-live-hint">Chọn tiêu chí để lọc trực tiếp</span>
+              <button class="btn btn-secondary" type="reset">Đặt lại</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <div class="results-bar">
+        <p class="results-count">Không gian học tập đạt chuẩn (8 địa điểm khảo sát)</p>
+        <label class="sort-control" for="sort-select">
+          <span>Sắp xếp:</span>
+          <select id="sort-select" class="sort-select" name="sort">
+            <option value="price_asc" selected>Giá thấp đến cao</option>
+            <option value="survey_newest">Khảo sát mới nhất</option>
+            <option value="open_late">Ưu tiên mở 24/7 &amp; mở khuya</option>
+          </select>
+        </label>
+      </div>
+
+      <section id="spaces-grid" class="card-grid" aria-label="Danh sách địa điểm học tập">
+        <article
+          class="space-card"
+          data-model="study_hub"
+          data-open-late="true"
+          data-open-24h="true"
+          data-group="true"
+          data-outlets="all_tables"
+          data-perks="true"
+          data-budget="true"
+        >
+          <figure class="card-media">
+            <img src="./assets/img/study-hub.svg" alt="Khu tự học yên tĩnh tại Way Station Hub" loading="lazy">
+            <figcaption class="sr-only">Study Hub mua thời gian với 3 cơ sở tại TP.HCM</figcaption>
+            <span class="badge-model">Study Hub · Mua thời gian</span>
+            <span class="badge-survey">3 cơ sở · ✓ Khảo sát 12/2026</span>
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title"><a href="./detail.html">Way Station Hub</a></h2>
+            <p class="card-meta">3 cơ sở (Quận 10 · Bình Thạnh · Thủ Đức) · Có cơ sở 24/7</p>
+            <div class="chips-row">
+              <span class="chip">Mọi bàn đều có</span>
+              <span class="chip chip-perk">Free ChatGPT Plus</span>
+              <span class="chip">Có khu học nhóm</span>
+              <span class="chip">Mở 24/7</span>
+            </div>
+            <div class="card-footer">
+              <div class="price-tag">45.000đ <span class="price-unit">/ buổi</span></div>
+              <div class="card-actions">
+                <a class="btn btn-sm btn-secondary" href="./saved.html">☆ Lưu</a>
+                <a class="btn btn-sm btn-primary" href="./detail.html">Chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="space-card"
+          data-model="library"
+          data-open-late="false"
+          data-open-24h="false"
+          data-group="false"
+          data-outlets="most_tables"
+          data-perks="true"
+          data-budget="true"
+        >
+          <figure class="card-media">
+            <img src="./assets/img/library.svg" alt="Phòng đọc tại Thư viện Khoa học Tổng hợp TP.HCM" loading="lazy">
+            <figcaption class="sr-only">Thư viện công lập yên tĩnh tại Quận 1</figcaption>
+            <span class="badge-model">Thư viện / Khu tự học</span>
+            <span class="badge-survey">✓ Khảo sát 12/2026</span>
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title"><a href="./detail.html">Thư viện Khoa học Tổng hợp TP.HCM</a></h2>
+            <p class="card-meta">Quận 1 · Gần ĐH KHXH&amp;NV / ĐH Sài Gòn · 07:30 – 21:00</p>
+            <div class="chips-row">
+              <span class="chip">Đa số bàn có ổ cắm</span>
+              <span class="chip chip-perk">Kho tài liệu học thuật</span>
+              <span class="chip">Chuyên tự học</span>
+            </div>
+            <div class="card-footer">
+              <div class="price-tag">Miễn phí</div>
+              <div class="card-actions">
+                <a class="btn btn-sm btn-secondary" href="./saved.html">☆ Lưu</a>
+                <a class="btn btn-sm btn-primary" href="./detail.html">Chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="space-card"
+          data-model="study_cafe"
+          data-open-late="true"
+          data-open-24h="false"
+          data-group="true"
+          data-outlets="wall_only"
+          data-perks="true"
+          data-budget="true"
+        >
+          <figure class="card-media">
+            <img src="./assets/img/study-cafe.svg" alt="Không gian Silent Leaf Study Cafe" loading="lazy">
+            <figcaption class="sr-only">Study Cafe tách biệt khu tự học tầng 2 và khu nhóm tầng 1</figcaption>
+            <span class="badge-model">Study Cafe tách khu</span>
+            <span class="badge-survey">✓ Khảo sát 11/2026</span>
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title"><a href="./detail.html">Silent Leaf Study Cafe</a></h2>
+            <p class="card-meta">Quận 3 · Cách ĐH Kinh tế UEH 500m · 08:00 – 22:30</p>
+            <div class="chips-row">
+              <span class="chip">Ổ cắm theo vách tường</span>
+              <span class="chip chip-perk">Trà &amp; nước lọc tự pha</span>
+              <span class="chip">Có khu học nhóm</span>
+              <span class="chip">Mở khuya</span>
+            </div>
+            <div class="card-footer">
+              <div class="price-tag">45.000đ <span class="price-unit">/ buổi</span></div>
+              <div class="card-actions">
+                <a class="btn btn-sm btn-secondary" href="./saved.html">☆ Lưu</a>
+                <a class="btn btn-sm btn-primary" href="./detail.html">Chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="space-card"
+          data-model="study_hub"
+          data-open-late="true"
+          data-open-24h="true"
+          data-group="true"
+          data-outlets="all_tables"
+          data-perks="true"
+          data-budget="true"
+        >
+          <figure class="card-media">
+            <img src="./assets/img/study-hub.svg" alt="Cabin tự học tại The Nest Study Hub" loading="lazy">
+            <figcaption class="sr-only">Study Hub có 2 cơ sở tại Tân Bình và Phú Nhuận</figcaption>
+            <span class="badge-model">Study Hub · Mua thời gian</span>
+            <span class="badge-survey">2 cơ sở · ✓ Khảo sát 12/2026</span>
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title"><a href="./detail.html">The Nest Study Hub</a></h2>
+            <p class="card-meta">2 cơ sở (Tân Bình · Phú Nhuận) · Có cơ sở 24/7</p>
+            <div class="chips-row">
+              <span class="chip">Mọi bàn đều có</span>
+              <span class="chip chip-perk">Mượn màn hình phụ 24 inch</span>
+              <span class="chip">Có khu học nhóm</span>
+              <span class="chip">Mở 24/7</span>
+            </div>
+            <div class="card-footer">
+              <div class="price-tag">50.000đ <span class="price-unit">/ buổi</span></div>
+              <div class="card-actions">
+                <a class="btn btn-sm btn-secondary" href="./saved.html">☆ Lưu</a>
+                <a class="btn btn-sm btn-primary" href="./detail.html">Chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="space-card"
+          data-model="library"
+          data-open-late="false"
+          data-open-24h="false"
+          data-group="true"
+          data-outlets="all_tables"
+          data-perks="true"
+          data-budget="true"
+        >
+          <figure class="card-media">
+            <img src="./assets/img/library.svg" alt="Khu tự học tại Thư viện Trung tâm ĐHQG TP.HCM" loading="lazy">
+            <figcaption class="sr-only">Thư viện đại học quy mô lớn tại Làng Đại học Thủ Đức</figcaption>
+            <span class="badge-model">Thư viện / Khu tự học</span>
+            <span class="badge-survey">✓ Khảo sát 12/2026</span>
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title"><a href="./detail.html">Thư viện Trung tâm ĐHQG TP.HCM</a></h2>
+            <p class="card-meta">Thủ Đức · Trung tâm Làng ĐH · 07:30 – 20:30</p>
+            <div class="chips-row">
+              <span class="chip">Mọi bàn đều có</span>
+              <span class="chip chip-perk">Phòng máy tra cứu</span>
+              <span class="chip">Có khu học nhóm</span>
+            </div>
+            <div class="card-footer">
+              <div class="price-tag">Miễn phí</div>
+              <div class="card-actions">
+                <a class="btn btn-sm btn-secondary" href="./saved.html">☆ Lưu</a>
+                <a class="btn btn-sm btn-primary" href="./detail.html">Chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="space-card"
+          data-model="study_hub"
+          data-open-late="true"
+          data-open-24h="true"
+          data-group="true"
+          data-outlets="all_tables"
+          data-perks="true"
+          data-budget="false"
+        >
+          <figure class="card-media">
+            <img src="./assets/img/study-hub.svg" alt="Không gian Focus Desk 24/7 Co-Study" loading="lazy">
+            <figcaption class="sr-only">Study Hub mở cửa 24/7 gần ĐH HUTECH và Ngoại thương</figcaption>
+            <span class="badge-model">Study Hub · Mua thời gian</span>
+            <span class="badge-survey">✓ Khảo sát 12/2026</span>
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title"><a href="./detail.html">Focus Desk 24/7 Co-Study</a></h2>
+            <p class="card-meta">Bình Thạnh · Cách ĐH HUTECH &amp; FTU 300m · Mở cửa 24/7</p>
+            <div class="chips-row">
+              <span class="chip">Mọi bàn đều có</span>
+              <span class="chip chip-perk">Free ChatGPT Plus</span>
+              <span class="chip">Có khu học nhóm</span>
+              <span class="chip">Mở 24/7</span>
+            </div>
+            <div class="card-footer">
+              <div class="price-tag">55.000đ <span class="price-unit">/ buổi</span></div>
+              <div class="card-actions">
+                <a class="btn btn-sm btn-secondary" href="./saved.html">☆ Lưu</a>
+                <a class="btn btn-sm btn-primary" href="./detail.html">Chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="space-card"
+          data-model="study_cafe"
+          data-open-late="false"
+          data-open-24h="false"
+          data-group="false"
+          data-outlets="most_tables"
+          data-perks="true"
+          data-budget="true"
+        >
+          <figure class="card-media">
+            <img src="./assets/img/study-cafe.svg" alt="Khu tự học tầng 2 An Nhiên Study Cafe" loading="lazy">
+            <figcaption class="sr-only">Study Cafe có khu yên tĩnh cách âm tầng 2 tại Quận 10</figcaption>
+            <span class="badge-model">Study Cafe tách khu</span>
+            <span class="badge-survey">✓ Khảo sát 10/2026</span>
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title"><a href="./detail.html">An Nhiên Study Cafe (Khu yên tĩnh tầng 2)</a></h2>
+            <p class="card-meta">Quận 10 · Cách UEH Cơ sở B 250m · 07:30 – 22:00</p>
+            <div class="chips-row">
+              <span class="chip">Đa số bàn có ổ cắm</span>
+              <span class="chip chip-perk">Nước lọc miễn phí</span>
+              <span class="chip">Chuyên tự học</span>
+            </div>
+            <div class="card-footer">
+              <div class="price-tag">40.000đ <span class="price-unit">/ buổi</span></div>
+              <div class="card-actions">
+                <a class="btn btn-sm btn-secondary" href="./saved.html">☆ Lưu</a>
+                <a class="btn btn-sm btn-primary" href="./detail.html">Chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="space-card"
+          data-model="study_cafe"
+          data-open-late="true"
+          data-open-24h="true"
+          data-group="true"
+          data-outlets="all_tables"
+          data-perks="true"
+          data-budget="true"
+        >
+          <figure class="card-media">
+            <img src="./assets/img/study-cafe.svg" alt="Không gian Owl House Study &amp; Chill" loading="lazy">
+            <figcaption class="sr-only">Study Cafe mở cửa 24/7 tại Thủ Đức</figcaption>
+            <span class="badge-model">Study Cafe tách khu</span>
+            <span class="badge-survey">✓ Khảo sát 12/2026</span>
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title"><a href="./detail.html">Owl House Study &amp; Chill</a></h2>
+            <p class="card-meta">Thủ Đức · Gần ĐH Ngân hàng &amp; SPKT · Mở cửa 24/7</p>
+            <div class="chips-row">
+              <span class="chip">Mọi bàn đều có</span>
+              <span class="chip chip-perk">Trà thảo mộc &amp; nước lọc miễn phí</span>
+              <span class="chip">Có khu học nhóm</span>
+              <span class="chip">Mở 24/7</span>
+            </div>
+            <div class="card-footer">
+              <div class="price-tag">48.000đ <span class="price-unit">/ buổi</span></div>
+              <div class="card-actions">
+                <a class="btn btn-sm btn-secondary" href="./saved.html">☆ Lưu</a>
+                <a class="btn btn-sm btn-primary" href="./detail.html">Chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>StudySpot</strong> · Đề tài 12 — Không gian học tập cho sinh viên (Tuần 3 MVP)</p>
+      <p>Thực hiện: Hồ Đặng Đăng Dương (`26665281`) · HTML5 + CSS3 thuần (Không dùng JavaScript)</p>
+    </div>
+  </footer>
+</body>
+</html>

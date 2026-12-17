@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách đã lưu &amp; So sánh nhanh — StudySpot</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>
+          StudySpot
+          <span class="brand-sub">Không gian học tập chuyên biệt cho sinh viên</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a class="nav-link" href="./index.html">Trang chủ</a>
+        <a class="nav-link" href="./saved.html" aria-current="page">
+          Đã lưu
+          <span class="nav-badge">3</span>
+        </a>
+        <a class="nav-cta" href="./contribute.html">Đóng góp địa điểm</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-content">
+    <div class="container">
+      <div class="saved-header">
+        <div class="saved-title-group">
+          <h1>Địa điểm đã lưu &amp; So sánh nhanh (3)</h1>
+          <span class="p1-badge">P1 — Mở rộng</span>
+        </div>
+        <a class="btn btn-secondary" href="./index.html">&larr; Tiếp tục khám phá</a>
+      </div>
+
+      <section id="saved-table-section" class="section-card" aria-label="Bảng so sánh địa điểm đã lưu">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Địa điểm</th>
+                <th scope="col">Mô hình không gian</th>
+                <th scope="col">Giá / buổi</th>
+                <th scope="col">Ổ cắm điện</th>
+                <th scope="col">Dịch vụ đặc biệt</th>
+                <th scope="col">Khu học nhóm</th>
+                <th scope="col">Giờ mở cửa</th>
+                <th scope="col">Hành động</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong><a href="./detail.html">Way Station Hub — Q.10</a></strong><br>
+                  <span class="price-unit">3 cơ sở (Q.10 · Bình Thạnh · Thủ Đức)</span>
+                </td>
+                <td>Study Hub · Mua thời gian</td>
+                <td class="price-cell">45.000đ / buổi</td>
+                <td>Mọi bàn đều có</td>
+                <td>Free ChatGPT Plus, nước lọc</td>
+                <td>Phòng cách âm 4–8 người</td>
+                <td>07:30 – 22:30</td>
+                <td class="table-actions">
+                  <a class="btn btn-sm btn-primary" href="./detail.html">Xem chi tiết</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong><a href="./detail.html">Thư viện KHTH — Q.1</a></strong><br>
+                  <span class="price-unit">Quận 1 · Gần ĐH KHXH&amp;NV</span>
+                </td>
+                <td>Thư viện công lập</td>
+                <td class="price-cell">Miễn phí</td>
+                <td>Đa số bàn có ổ</td>
+                <td>Kho tài liệu, gửi xe rẻ</td>
+                <td>Chỉ tự học im lặng</td>
+                <td>07:30 – 21:00</td>
+                <td class="table-actions">
+                  <a class="btn btn-sm btn-primary" href="./detail.html">Xem chi tiết</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong><a href="./detail.html">Silent Leaf Study Cafe</a></strong><br>
+                  <span class="price-unit">Quận 3 · Cách UEH 500m</span>
+                </td>
+                <td>Study Cafe tách khu</td>
+                <td class="price-cell">45.000đ / buổi</td>
+                <td>Vách tường (70%)</td>
+                <td>Nước lọc &amp; trà tự pha</td>
+                <td>Tầng 1 riêng biệt (4–6N)</td>
+                <td>08:00 – 22:30</td>
+                <td class="table-actions">
+                  <a class="btn btn-sm btn-primary" href="./detail.html">Xem chi tiết</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="saved-empty-state" class="empty-state" aria-label="Minh họa trạng thái rỗng">
+        <span class="empty-state-tag">Minh họa Trạng thái rỗng (Empty State — khi danh sách lưu = 0)</span>
+        <h2>Bạn chưa lưu địa điểm học tập nào</h2>
+        <p>Lưu tối đa 3–5 địa điểm đạt chuẩn để đối chiếu nhanh mô hình tính phí, ổ cắm và dịch vụ đặc biệt trong mùa thi.</p>
+        <a class="btn btn-primary" href="./index.html">Khám phá không gian học ngay &rarr;</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>StudySpot</strong> · Đề tài 12 — Không gian học tập cho sinh viên (Tuần 3 MVP)</p>
+      <p>Thực hiện: Hồ Đặng Đăng Dương (`26665281`) · HTML5 + CSS3 thuần (Không dùng JavaScript)</p>
+    </div>
+  </footer>
+</body>
+</html>
