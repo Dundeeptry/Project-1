@@ -16,25 +16,49 @@ Website **tra cứu và đối chiếu** các **không gian học tập chuyên 
 
 > Chi tiết phân tích bài toán, User Persona, tiêu chí tuyển chọn mô hình, kiểm soát chất lượng đóng góp và bảng phân công xem tại:
 > - **Tuần 1:** [docs/week1-product-definition.md](docs/week1-product-definition.md)
-> - **Tuần 2 (User Flow & Đặc tả dữ liệu):** [docs/week2-flow-and-data.md](docs/week2-flow-and-data.md) · [Figma Layout](https://www.figma.com/design/lYm11OwNZLNXj7pkbcLMKZ) · [FigJam User Flow](https://www.figma.com/board/e5gLnBhz21csBh9yihNhK7)
+> - **Tuần 2 (User Flow, Data Flow & Đặc tả dữ liệu):** [docs/week2-flow-and-data.md](docs/week2-flow-and-data.md) · [Figma Layout](https://www.figma.com/design/lYm11OwNZLNXj7pkbcLMKZ) · [FigJam User Flow & Data Flow](https://www.figma.com/board/e5gLnBhz21csBh9yihNhK7)
+> - **Tuần 3 (Nhật ký lỗi & rào cản kỹ thuật):** [docs/week3-issues-log.md](docs/week3-issues-log.md)
 
 ## Lộ trình 4 tuần
 
 - **Tuần 1 — Khởi động & Định hình sản phẩm *(Đã hoàn thành)*:** Chốt đề tài theo mô hình không gian học tập khả thi, phân tích bài toán, User Persona, tính năng cốt lõi và khởi tạo Git repo.
 - **Tuần 2 — Thiết kế luồng & Dữ liệu *(Đã hoàn thành)*:** Phác thảo giao diện 4 trang trên Figma, vẽ luồng người dùng hoàn chỉnh trên FigJam và đặc tả cấu trúc dữ liệu từng màn hình (gồm trạng thái `Empty / Pending / Approved`).
-- **Tuần 3 — Phát triển tính năng & Demo bước đầu:** Dựng các trang tính năng cốt lõi (`index.html`, `detail.html`, `contribute.html`), push code lên Git đúng hạn, demo ngắn và ghi nhận lỗi/rào cản kỹ thuật.
+- **Tuần 3 — Phát triển tính năng & Demo bước đầu *(Đã hoàn thành bước đầu)*:** Hoàn thiện 4 trang HTML5 + CSS3 thuần (`index.html`, `detail.html`, `contribute.html`, `saved.html`, không dùng JavaScript), ghi nhận lỗi/rào cản kỹ thuật và đẩy mã nguồn lên GitHub.
 - **Tuần 4 — Tích hợp, Kiểm thử & Hoàn thiện:** Hoàn thiện tính năng, ghép nối sản phẩm liền mạch, kiểm thử luồng sử dụng thực tế, sửa lỗi và chuẩn bị bản demo chỉn chu trên Git.
 
-## Cấu trúc thư mục (Tuần 2)
+## Cấu trúc thư mục (Tuần 3)
 
 ```text
 PRJ1/
 ├── .gitignore
 ├── README.md
-└── docs/
-    ├── week1-product-definition.md
-    └── week2-flow-and-data.md
+├── index.html
+├── detail.html
+├── contribute.html
+├── saved.html
+├── assets/
+│   └── img/
+│       ├── library.svg
+│       ├── study-cafe.svg
+│       └── study-hub.svg
+├── css/
+│   └── styles.css
+├── data/
+│   └── spaces.json
+├── docs/
+│   ├── Bao-cao-Tuan-1-StudySpot.docx
+│   ├── Bao-cao-Tuan-2-StudySpot.docx
+│   ├── week1-product-definition.md
+│   ├── week2-flow-and-data.md
+│   └── week3-issues-log.md
+└── tests/
+    └── verify-data.mjs
 ```
+
+## Cách chạy thử
+
+- Mở trực tiếp `index.html` trên trình duyệt hiện đại (Chrome/Edge 105+, Firefox 121+) để trải nghiệm bộ lọc CSS `:has()`, đổi chi nhánh trên `detail.html`, HTML5 validation trên `contribute.html` và bảng so sánh 8 cột trên `saved.html`.
+- Chạy `node tests/verify-data.mjs` để tự kiểm tra cấu trúc HTML5/CSS3 thuần và dữ liệu tham chiếu `data/spaces.json`.
 
 ## Quy ước Git & Thực hiện
 
