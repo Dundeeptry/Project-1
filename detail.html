@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Way Station Hub — Chi tiết địa điểm — StudySpot</title>
+  <title>Ways Station Hub — Chi tiết địa điểm — StudySpot</title>
   <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
@@ -22,123 +22,83 @@
           Đã lưu
           <span class="nav-badge">3</span>
         </a>
+        <a class="nav-link" href="./admin.html" hidden>Quản trị</a>
         <a class="nav-cta" href="./contribute.html">Đóng góp địa điểm</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content" class="main-content">
-    <div class="container">
+    <div id="detail-root" class="container">
       <nav id="breadcrumb" class="breadcrumb" aria-label="Đường dẫn">
         <a href="./index.html">Trang chủ</a>
         <span aria-hidden="true">/</span>
         <span>Study Hub · Mua thời gian</span>
         <span aria-hidden="true">/</span>
-        <strong>Way Station Hub</strong>
+        <strong>Ways Station Hub</strong>
       </nav>
 
       <div class="branch-scope">
-        <input id="branch-q10" class="sr-only" type="radio" name="branch" value="q10" checked>
-        <input id="branch-bt" class="sr-only" type="radio" name="branch" value="binh-thanh">
+        <input id="branch-bt" class="sr-only" type="radio" name="branch" value="binh-thanh" checked>
         <input id="branch-td" class="sr-only" type="radio" name="branch" value="thu-duc">
+        <input id="branch-tb" class="sr-only" type="radio" name="branch" value="tan-binh">
 
         <nav id="branch-selector" class="branch-selector" aria-label="Chọn cơ sở">
           <div class="branch-header">
             <div class="branch-title-wrap">
-              <h2>Chọn cơ sở của Way Station Hub</h2>
+              <h2>Chọn cơ sở của Ways Station Hub</h2>
               <span class="branch-count-pill">3 chi nhánh</span>
             </div>
             <p class="branch-note">Bảng giá &amp; nội quy áp dụng chung · Địa chỉ, giờ mở cửa hiển thị theo cơ sở đang chọn</p>
           </div>
           <div class="branch-grid">
-            <label class="branch-card" for="branch-q10">
-              <span class="branch-card-top">
-                <strong>Cơ sở Quận 10</strong>
-                <span class="branch-status">Mở khuya</span>
-              </span>
-              <p>268 Lý Thường Kiệt · Cách ĐH Bách Khoa 600m</p>
-              <p>07:30 – 22:30 · Phòng nhóm 4–8 người</p>
-            </label>
-
             <label class="branch-card" for="branch-bt">
               <span class="branch-card-top">
                 <strong>Cơ sở Bình Thạnh</strong>
                 <span class="branch-status">Mở 24/7</span>
               </span>
-              <p>145 Điện Biên Phủ · Gần ĐH HUTECH / GTVT</p>
-              <p>Mở cửa 24/7 · Phòng nhóm 4–6 người</p>
+              <p>Lầu 2, 165 Ung Văn Khiêm · Gần ĐH HUTECH / GTVT</p>
+              <p>Mở cửa 24/7 · 4–8 người</p>
             </label>
 
             <label class="branch-card" for="branch-td">
               <span class="branch-card-top">
                 <strong>Cơ sở Thủ Đức</strong>
-                <span class="branch-status">Mở khuya</span>
+                <span class="branch-status">Mở 24/7</span>
               </span>
-              <p>18 Võ Văn Ngân · Gần ĐH SPKT / Làng ĐH</p>
-              <p>07:00 – 23:00 · Khu tự học &amp; thảo luận</p>
+              <p>6 Trương Văn Hải · Gần ĐH SPKT / Ngã tư Thủ Đức</p>
+              <p>Mở cửa 24/7 · 4–6 người</p>
+            </label>
+
+            <label class="branch-card" for="branch-tb">
+              <span class="branch-card-top">
+                <strong>Cơ sở Tân Bình</strong>
+                <span class="branch-status">Mở 24/7</span>
+              </span>
+              <p>1 Thái Thị Nhạn · Gần trục Âu Cơ / Tân Bình</p>
+              <p>Mở cửa 24/7 · Khu tự học &amp; thảo luận</p>
             </label>
           </div>
         </nav>
 
-        <article class="branch-panel" data-branch="q10" aria-label="Chi tiết Cơ sở Quận 10">
-          <section class="overview-card">
-            <figure class="detail-figure">
-              <img src="./assets/img/study-hub.svg" alt="Khu tự học yên tĩnh tại Way Station Hub Cơ sở Quận 10">
-              <figcaption>Khu tự học yên tĩnh &amp; phòng nhóm cách âm tại Way Station Hub — Cơ sở Quận 10</figcaption>
-            </figure>
-            <div class="overview-info">
-              <span class="survey-pill">✓ Thông số khảo sát thực tế bởi StudySpot (Cập nhật 12/2026)</span>
-              <h1>Way Station Hub — Cơ sở Quận 10</h1>
-              <ul class="info-list">
-                <li><strong>Mô hình:</strong> Study Hub · Mua thời gian</li>
-                <li><strong>Địa chỉ:</strong> 268 Lý Thường Kiệt, P.14, Quận 10, TP.HCM (Cách ĐH Bách Khoa 600m)</li>
-                <li><strong>Giờ mở cửa:</strong> 07:30 – 22:30 (Tất cả các ngày, giữ yên tĩnh cả cuối tuần)</li>
-                <li><strong>Liên hệ cơ sở:</strong> 0909 123 456</li>
-              </ul>
-              <div class="overview-actions">
-                <a class="btn btn-primary" href="./saved.html">☆ Lưu vào danh sách so sánh</a>
-                <a class="btn btn-secondary" href="https://maps.google.com/?q=268+Ly+Thuong+Kiet+Quan+10+TPHCM" target="_blank" rel="noopener noreferrer">Xem vị trí &amp; nhận xét trên Google Maps &nearr;</a>
-              </div>
-            </div>
-          </section>
-
-          <section class="specs-grid" aria-label="Thông số nhanh Cơ sở Quận 10">
-            <div class="spec-tile">
-              <span class="spec-kicker">Ổ cắm điện</span>
-              <p class="spec-value">Mọi bàn đều có</p>
-              <p class="spec-note">Ổ cắm đôi có tiếp địa tiện lợi tại từng vị trí</p>
-            </div>
-            <div class="spec-tile">
-              <span class="spec-kicker">Dịch vụ đặc biệt</span>
-              <p class="spec-value">Free ChatGPT Plus</p>
-              <p class="spec-note">Kèm nước lọc miễn phí &amp; gửi xe miễn phí</p>
-            </div>
-            <div class="spec-tile">
-              <span class="spec-kicker">Hỗ trợ học nhóm</span>
-              <p class="spec-value">Có phòng / khu tách biệt</p>
-              <p class="spec-note">Sức chứa: 4–8 người, cách âm riêng</p>
-            </div>
-          </section>
-        </article>
-
         <article class="branch-panel" data-branch="binh-thanh" aria-label="Chi tiết Cơ sở Bình Thạnh">
           <section class="overview-card">
             <figure class="detail-figure">
-              <img src="./assets/img/study-hub.svg" alt="Khu tự học 24/7 tại Way Station Hub Cơ sở Bình Thạnh">
-              <figcaption>Khu tự học mở cửa 24/7 tại Way Station Hub — Cơ sở Bình Thạnh</figcaption>
+              <img src="./assets/img/ways-station-hub.jpg" alt="Ảnh minh họa khu tự học tại Ways Station Hub Cơ sở Bình Thạnh">
+              <figcaption>Ảnh minh họa khu tự học mở cửa 24/7 tại Ways Station Hub — Cơ sở Bình Thạnh</figcaption>
             </figure>
             <div class="overview-info">
               <span class="survey-pill">✓ Thông số khảo sát thực tế bởi StudySpot (Cập nhật 12/2026)</span>
-              <h1>Way Station Hub — Cơ sở Bình Thạnh</h1>
+              <h1>Ways Station Hub — Cơ sở Bình Thạnh</h1>
               <ul class="info-list">
                 <li><strong>Mô hình:</strong> Study Hub · Mua thời gian</li>
-                <li><strong>Địa chỉ:</strong> 145 Điện Biên Phủ, P.15, Bình Thạnh, TP.HCM (Gần ĐH HUTECH / GTVT)</li>
-                <li><strong>Giờ mở cửa:</strong> Mở cửa 24/7 (Hỗ trợ sinh viên chạy đồ án xuyên đêm)</li>
-                <li><strong>Liên hệ cơ sở:</strong> 0909 123 457</li>
+                <li><strong>Địa chỉ:</strong> Lầu 2, 165 Ung Văn Khiêm, P.25, Bình Thạnh, TP.HCM (Gần ĐH HUTECH / GTVT)</li>
+                <li><strong>Giờ mở cửa:</strong> Mở cửa 24/7 (Hỗ trợ sinh viên học và chạy đồ án xuyên đêm)</li>
+                <li><strong>Liên hệ cơ sở:</strong> Xem trên waysstation.vn</li>
               </ul>
               <div class="overview-actions">
                 <a class="btn btn-primary" href="./saved.html">☆ Lưu vào danh sách so sánh</a>
-                <a class="btn btn-secondary" href="https://maps.google.com/?q=145+Dien+Bien+Phu+Binh+Thanh+TPHCM" target="_blank" rel="noopener noreferrer">Xem vị trí &amp; nhận xét trên Google Maps &nearr;</a>
+                <a class="btn btn-secondary" href="https://maps.google.com/?q=Ways+Station+165+Ung+Van+Khiem+Binh+Thanh+TPHCM" target="_blank" rel="noopener noreferrer">Xem vị trí &amp; nhận xét trên Google Maps &nearr;</a>
               </div>
             </div>
           </section>
@@ -147,17 +107,17 @@
             <div class="spec-tile">
               <span class="spec-kicker">Ổ cắm điện</span>
               <p class="spec-value">Mọi bàn đều có</p>
-              <p class="spec-note">Đầy đủ ổ cắm 3 chấu tại khu xuyên đêm</p>
+              <p class="spec-note">Đầy đủ ổ cắm thuận tiện cho laptop tại mọi vị trí ngồi</p>
             </div>
             <div class="spec-tile">
               <span class="spec-kicker">Dịch vụ đặc biệt</span>
-              <p class="spec-value">Free ChatGPT Plus</p>
-              <p class="spec-note">Kèm nước lọc miễn phí &amp; gửi xe miễn phí</p>
+              <p class="spec-value">Nước lọc miễn phí</p>
+              <p class="spec-note">Gửi xe miễn phí · Mượn đèn &amp; phụ kiện học</p>
             </div>
             <div class="spec-tile">
               <span class="spec-kicker">Hỗ trợ học nhóm</span>
               <p class="spec-value">Có phòng / khu tách biệt</p>
-              <p class="spec-note">Sức chứa: 4–6 người, đặt theo khung giờ</p>
+              <p class="spec-note">Sức chứa: 4–8 người</p>
             </div>
           </section>
         </article>
@@ -165,21 +125,21 @@
         <article class="branch-panel" data-branch="thu-duc" aria-label="Chi tiết Cơ sở Thủ Đức">
           <section class="overview-card">
             <figure class="detail-figure">
-              <img src="./assets/img/study-hub.svg" alt="Khu tự học tại Way Station Hub Cơ sở Thủ Đức">
-              <figcaption>Không gian tự học và thảo luận gần Làng ĐH tại Cơ sở Thủ Đức</figcaption>
+              <img src="./assets/img/ways-station-hub.jpg" alt="Ảnh minh họa khu tự học tại Ways Station Hub Cơ sở Thủ Đức">
+              <figcaption>Ảnh minh họa khu tự học và thảo luận gần Ngã tư Thủ Đức</figcaption>
             </figure>
             <div class="overview-info">
               <span class="survey-pill">✓ Thông số khảo sát thực tế bởi StudySpot (Cập nhật 12/2026)</span>
-              <h1>Way Station Hub — Cơ sở Thủ Đức</h1>
+              <h1>Ways Station Hub — Cơ sở Thủ Đức</h1>
               <ul class="info-list">
                 <li><strong>Mô hình:</strong> Study Hub · Mua thời gian</li>
-                <li><strong>Địa chỉ:</strong> 18 Võ Văn Ngân, P. Trường Thọ, TP. Thủ Đức (Gần ĐH SPKT / Làng ĐH)</li>
-                <li><strong>Giờ mở cửa:</strong> 07:00 – 23:00 (Mở khuya phục vụ mùa thi)</li>
-                <li><strong>Liên hệ cơ sở:</strong> 0909 123 458</li>
+                <li><strong>Địa chỉ:</strong> 6 Trương Văn Hải, P. Tăng Nhơn Phú B, TP. Thủ Đức (Gần ĐH SPKT / Ngã tư Thủ Đức)</li>
+                <li><strong>Giờ mở cửa:</strong> Mở cửa 24/7</li>
+                <li><strong>Liên hệ cơ sở:</strong> Xem trên waysstation.vn</li>
               </ul>
               <div class="overview-actions">
                 <a class="btn btn-primary" href="./saved.html">☆ Lưu vào danh sách so sánh</a>
-                <a class="btn btn-secondary" href="https://maps.google.com/?q=18+Vo+Van+Ngan+Thu+Duc+TPHCM" target="_blank" rel="noopener noreferrer">Xem vị trí &amp; nhận xét trên Google Maps &nearr;</a>
+                <a class="btn btn-secondary" href="https://maps.google.com/?q=Ways+Station+6+Truong+Van+Hai+Thu+Duc+TPHCM" target="_blank" rel="noopener noreferrer">Xem vị trí &amp; nhận xét trên Google Maps &nearr;</a>
               </div>
             </div>
           </section>
@@ -188,17 +148,58 @@
             <div class="spec-tile">
               <span class="spec-kicker">Ổ cắm điện</span>
               <p class="spec-value">Mọi bàn đều có</p>
-              <p class="spec-note">Trang bị ổ cắm âm bàn cho toàn bộ chỗ ngồi</p>
+              <p class="spec-note">Đầy đủ ổ cắm thuận tiện cho laptop tại mọi vị trí ngồi</p>
             </div>
             <div class="spec-tile">
               <span class="spec-kicker">Dịch vụ đặc biệt</span>
-              <p class="spec-value">Free ChatGPT Plus</p>
-              <p class="spec-note">Kèm nước lọc miễn phí &amp; gửi xe miễn phí</p>
+              <p class="spec-value">Nước lọc miễn phí</p>
+              <p class="spec-note">Gửi xe miễn phí · Mượn đèn &amp; phụ kiện học</p>
             </div>
             <div class="spec-tile">
               <span class="spec-kicker">Hỗ trợ học nhóm</span>
               <p class="spec-value">Có phòng / khu tách biệt</p>
-              <p class="spec-note">Khu tự học &amp; thảo luận nhóm phân tầng riêng</p>
+              <p class="spec-note">Sức chứa: 4–6 người</p>
+            </div>
+          </section>
+        </article>
+
+        <article class="branch-panel" data-branch="tan-binh" aria-label="Chi tiết Cơ sở Tân Bình">
+          <section class="overview-card">
+            <figure class="detail-figure">
+              <img src="./assets/img/ways-station-hub.jpg" alt="Ảnh minh họa khu tự học tại Ways Station Hub Cơ sở Tân Bình">
+              <figcaption>Ảnh minh họa không gian tự học 24/7 tại Cơ sở Tân Bình</figcaption>
+            </figure>
+            <div class="overview-info">
+              <span class="survey-pill">✓ Thông số khảo sát thực tế bởi StudySpot (Cập nhật 12/2026)</span>
+              <h1>Ways Station Hub — Cơ sở Tân Bình</h1>
+              <ul class="info-list">
+                <li><strong>Mô hình:</strong> Study Hub · Mua thời gian</li>
+                <li><strong>Địa chỉ:</strong> 1 Thái Thị Nhạn, P.10, Tân Bình, TP.HCM (Gần trục Âu Cơ / Tân Bình)</li>
+                <li><strong>Giờ mở cửa:</strong> Mở cửa 24/7</li>
+                <li><strong>Liên hệ cơ sở:</strong> Xem trên waysstation.vn</li>
+              </ul>
+              <div class="overview-actions">
+                <a class="btn btn-primary" href="./saved.html">☆ Lưu vào danh sách so sánh</a>
+                <a class="btn btn-secondary" href="https://maps.google.com/?q=Ways+Station+1+Thai+Thi+Nhan+Tan+Binh+TPHCM" target="_blank" rel="noopener noreferrer">Xem vị trí &amp; nhận xét trên Google Maps &nearr;</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="specs-grid" aria-label="Thông số nhanh Cơ sở Tân Bình">
+            <div class="spec-tile">
+              <span class="spec-kicker">Ổ cắm điện</span>
+              <p class="spec-value">Mọi bàn đều có</p>
+              <p class="spec-note">Đầy đủ ổ cắm thuận tiện cho laptop tại mọi vị trí ngồi</p>
+            </div>
+            <div class="spec-tile">
+              <span class="spec-kicker">Dịch vụ đặc biệt</span>
+              <p class="spec-value">Nước lọc miễn phí</p>
+              <p class="spec-note">Gửi xe miễn phí · Mượn đèn &amp; phụ kiện học</p>
+            </div>
+            <div class="spec-tile">
+              <span class="spec-kicker">Hỗ trợ học nhóm</span>
+              <p class="spec-value">Có phòng / khu tách biệt</p>
+              <p class="spec-note">Khu tự học &amp; thảo luận</p>
             </div>
           </section>
         </article>
@@ -206,12 +207,12 @@
 
       <section class="policy-box" aria-label="Nội quy giữ yên tĩnh">
         <h2>Nội quy giữ yên tĩnh &amp; Phân khu (Study Hub · Mua thời gian)</h2>
-        <p>Khu tự học cá nhân (Tầng 2): Cấm trao đổi nói chuyện, bắt buộc đeo tai nghe và chuyển điện thoại sang chế độ rung. Khu thảo luận nhóm (Phòng kín Tầng 1): Cách âm riêng, được phép thảo luận nhóm 4–8 người mà không ảnh hưởng người tự học.</p>
+        <p>Tách biệt rõ khu tự học yên tĩnh cá nhân và khu bàn nhóm thảo luận; hỗ trợ mượn đèn bàn, tai nghe hoặc màn hình phụ tùy chi nhánh để tối ưu tập trung.</p>
       </section>
 
       <section class="section-card" aria-label="Bảng gói thời gian và loại chỗ ngồi">
         <h2>Bảng gói thời gian &amp; Loại chỗ ngồi</h2>
-        <p class="section-sub">Dịch vụ chung của quán (Free ChatGPT Plus, nước lọc miễn phí, gửi xe miễn phí) áp dụng cho mọi gói · Khung giờ thường đông tham khảo: <strong>14:00 – 17:30 &amp; 18:30 – 21:00 (mùa thi)</strong>.</p>
+        <p class="section-sub">Dịch vụ chung của quán (Nước lọc miễn phí, gửi xe miễn phí, mượn đèn &amp; phụ kiện học) áp dụng cho mọi gói · Khung giờ thường đông tham khảo: <strong>14:00 – 17:30 &amp; 19:00 – 23:00 (mùa thi &amp; chạy deadline)</strong>.</p>
         <div class="table-wrap">
           <table>
             <thead>
@@ -223,24 +224,14 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>Bàn đơn tự học (Theo giờ)</strong></td>
-                <td class="price-cell">25.000đ / giờ</td>
-                <td>Tính lẻ linh hoạt theo thời gian ngồi thực tế, không ép gọi thêm nước</td>
+                <td><strong>Gói 4 giờ tự học</strong></td>
+                <td class="price-cell">25.000đ / 4 giờ</td>
+                <td>Kèm nước uống tự chọn theo gói, nước lọc &amp; gửi xe miễn phí</td>
               </tr>
               <tr>
-                <td><strong>Gói buổi tự học (4 giờ)</strong></td>
-                <td class="price-cell">45.000đ / buổi</td>
-                <td>Tiết kiệm hơn mua lẻ từng giờ, phù hợp tự học trọn buổi sáng / chiều / tối</td>
-              </tr>
-              <tr>
-                <td><strong>Vé cả ngày (Full-day)</strong></td>
-                <td class="price-cell">85.000đ / ngày</td>
-                <td>Ra vào tự do nhiều lần trong ngày, phù hợp ôn thi cả ngày</td>
-              </tr>
-              <tr>
-                <td><strong>Phòng nhóm kín (4–6 người)</strong></td>
-                <td class="price-cell">150.000đ / 2 giờ</td>
-                <td>Phòng cách âm tách biệt, trang bị sẵn bảng trắng &amp; màn hình TV trình chiếu</td>
+                <td><strong>Gói cả ngày / xuyên đêm</strong></td>
+                <td class="price-cell">49.000đ / ngày</td>
+                <td>Phù hợp sinh viên ôn thi hoặc chạy đồ án nhiều giờ liên tục</td>
               </tr>
             </tbody>
           </table>
@@ -250,20 +241,23 @@
       <section class="website-card" aria-label="Website chính thức của quán">
         <div class="website-card-info">
           <span class="branch-count-pill">Kênh thông tin chính thức</span>
-          <h2>Website chính thức của Way Station Hub</h2>
+          <h2>Website chính thức của Ways Station Hub</h2>
           <p class="section-sub">Xem bảng giá cập nhật mới nhất, chương trình ưu đãi sinh viên, lịch mở cửa và thông tin đặt phòng nhóm trực tiếp trên website của quán (mở trong tab mới).</p>
-          <p class="website-url">https://waystationhub.vn</p>
+          <p class="website-url">https://waysstation.vn</p>
         </div>
-        <a class="btn btn-primary btn-lg" href="https://waystationhub.vn" target="_blank" rel="noopener noreferrer">Truy cập website quán &nearr;</a>
+        <a class="btn btn-primary btn-lg" href="https://waysstation.vn" target="_blank" rel="noopener noreferrer">Truy cập website quán &nearr;</a>
       </section>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong>StudySpot</strong> · Đề tài 12 — Không gian học tập cho sinh viên (Tuần 3 MVP)</p>
-      <p>Thực hiện: Hồ Đặng Đăng Dương (`26665281`) · HTML5 + CSS3 thuần (Không dùng JavaScript)</p>
+      <p><strong>StudySpot</strong> · Đề tài 12 — Không gian học tập cho sinh viên (Tuần 4)</p>
+      <p>Thực hiện: Hồ Đặng Đăng Dương (`26665281`) · HTML5 + CSS3 + JavaScript</p>
     </div>
   </footer>
+  <script src="./js/spaces-data.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/detail.js"></script>
 </body>
 </html>

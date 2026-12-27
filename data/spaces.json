@@ -1,84 +1,72 @@
 [
   {
-    "id": "way-station-hub",
-    "name": "Way Station Hub",
+    "id": "ways-station-hub",
+    "name": "Ways Station Hub",
     "spaceModel": "study_hub",
-    "websiteUrl": "https://waystationhub.vn",
-    "image": "assets/img/study-hub.svg",
-    "imageCaption": "Khu tự học yên tĩnh & phòng nhóm cách âm tại Way Station Hub",
+    "websiteUrl": "https://waysstation.vn",
+    "image": "assets/img/ways-station-hub.jpg",
+    "imageCaption": "Ảnh minh họa khu tự học yên tĩnh & phòng nhóm tại Ways Station Hub",
     "specialPerks": [
-      "Free ChatGPT Plus",
       "Nước lọc miễn phí",
-      "Gửi xe miễn phí"
+      "Gửi xe miễn phí",
+      "Mượn đèn & phụ kiện học"
     ],
-    "quietPolicy": "Khu tự học cá nhân (Tầng 2): Cấm trao đổi nói chuyện, bắt buộc đeo tai nghe và chuyển điện thoại sang chế độ rung. Khu thảo luận nhóm (Phòng kín Tầng 1): Cách âm riêng, được phép thảo luận nhóm 4–8 người mà không ảnh hưởng người tự học.",
+    "quietPolicy": "Tách biệt rõ khu tự học yên tĩnh cá nhân và khu bàn nhóm thảo luận; hỗ trợ mượn đèn bàn, tai nghe hoặc màn hình phụ tùy chi nhánh để tối ưu tập trung.",
     "pricingPackages": [
       {
-        "package": "Bàn đơn tự học (Theo giờ)",
+        "package": "Gói 4 giờ tự học",
         "priceVnd": 25000,
-        "priceLabel": "25.000đ / giờ",
-        "packageNote": "Tính lẻ linh hoạt theo thời gian ngồi thực tế, không ép gọi thêm nước"
+        "priceLabel": "25.000đ / 4 giờ",
+        "packageNote": "Kèm nước uống tự chọn theo gói, nước lọc & gửi xe miễn phí"
       },
       {
-        "package": "Gói buổi tự học (4 giờ)",
-        "priceVnd": 45000,
-        "priceLabel": "45.000đ / buổi",
-        "packageNote": "Tiết kiệm hơn mua lẻ từng giờ, phù hợp tự học trọn buổi sáng / chiều / tối"
-      },
-      {
-        "package": "Vé cả ngày (Full-day)",
-        "priceVnd": 85000,
-        "priceLabel": "85.000đ / ngày",
-        "packageNote": "Ra vào tự do nhiều lần trong ngày, phù hợp ôn thi cả ngày"
-      },
-      {
-        "package": "Phòng nhóm kín (4–6 người)",
-        "priceVnd": 150000,
-        "priceLabel": "150.000đ / 2 giờ",
-        "packageNote": "Phòng cách âm tách biệt, trang bị sẵn bảng trắng & màn hình TV trình chiếu"
+        "package": "Gói cả ngày / xuyên đêm",
+        "priceVnd": 49000,
+        "priceLabel": "49.000đ / ngày",
+        "packageNote": "Phù hợp sinh viên ôn thi hoặc chạy đồ án nhiều giờ liên tục"
       }
     ],
-    "peakHoursNote": "14:00 – 17:30 & 18:30 – 21:00 (mùa thi)",
-    "minSessionPriceVnd": 45000,
+    "peakHoursNote": "14:00 – 17:30 & 19:00 – 23:00 (mùa thi & chạy deadline)",
+    "minSessionPriceVnd": 25000,
     "branches": [
-      {
-        "branchId": "q10",
-        "branchName": "Cơ sở Quận 10",
-        "district": "Quận 10",
-        "nearCampus": "Cách ĐH Bách Khoa 600m",
-        "address": "268 Lý Thường Kiệt, P.14, Quận 10, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=268+Ly+Thuong+Kiet+Quan+10+TPHCM",
-        "openHours": "07:30 – 22:30",
-        "openType": "late_night",
-        "contact": "0909 123 456",
-        "outletsLevel": "all_tables",
-        "groupSupport": true,
-        "groupCapacity": "4–8 người"
-      },
       {
         "branchId": "binh-thanh",
         "branchName": "Cơ sở Bình Thạnh",
         "district": "Bình Thạnh",
         "nearCampus": "Gần ĐH HUTECH / GTVT",
-        "address": "145 Điện Biên Phủ, P.15, Bình Thạnh, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=145+Dien+Bien+Phu+Binh+Thanh+TPHCM",
+        "address": "Lầu 2, 165 Ung Văn Khiêm, P.25, Bình Thạnh, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Ways+Station+165+Ung+Van+Khiem+Binh+Thanh+TPHCM",
         "openHours": "Mở cửa 24/7",
         "openType": "24h",
-        "contact": "0909 123 457",
+        "contact": "Xem trên waysstation.vn",
         "outletsLevel": "all_tables",
         "groupSupport": true,
-        "groupCapacity": "4–6 người"
+        "groupCapacity": "4–8 người"
       },
       {
         "branchId": "thu-duc",
         "branchName": "Cơ sở Thủ Đức",
         "district": "Thủ Đức",
-        "nearCampus": "Gần ĐH SPKT / Làng ĐH",
-        "address": "18 Võ Văn Ngân, P. Trường Thọ, TP. Thủ Đức",
-        "googleMapsUrl": "https://maps.google.com/?q=18+Vo+Van+Ngan+Thu+Duc+TPHCM",
-        "openHours": "07:00 – 23:00",
-        "openType": "late_night",
-        "contact": "0909 123 458",
+        "nearCampus": "Gần ĐH SPKT / Ngã tư Thủ Đức",
+        "address": "6 Trương Văn Hải, P. Tăng Nhơn Phú B, TP. Thủ Đức",
+        "googleMapsUrl": "https://maps.google.com/?q=Ways+Station+6+Truong+Van+Hai+Thu+Duc+TPHCM",
+        "openHours": "Mở cửa 24/7",
+        "openType": "24h",
+        "contact": "Xem trên waysstation.vn",
+        "outletsLevel": "all_tables",
+        "groupSupport": true,
+        "groupCapacity": "4–6 người"
+      },
+      {
+        "branchId": "tan-binh",
+        "branchName": "Cơ sở Tân Bình",
+        "district": "Tân Bình",
+        "nearCampus": "Gần trục Âu Cơ / Tân Bình",
+        "address": "1 Thái Thị Nhạn, P.10, Tân Bình, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Ways+Station+1+Thai+Thi+Nhan+Tan+Binh+TPHCM",
+        "openHours": "Mở cửa 24/7",
+        "openType": "24h",
+        "contact": "Xem trên waysstation.vn",
         "outletsLevel": "all_tables",
         "groupSupport": true,
         "groupCapacity": "Khu tự học & thảo luận"
@@ -92,8 +80,8 @@
     "name": "Thư viện Khoa học Tổng hợp TP.HCM",
     "spaceModel": "library",
     "websiteUrl": "https://thuvientphcm.gov.vn",
-    "image": "assets/img/library.svg",
-    "imageCaption": "Phòng đọc chính nhiều ánh sáng tự nhiên tại Thư viện KHTH",
+    "image": "assets/img/thu-vien-khth-tphcm.jpg",
+    "imageCaption": "Thư viện Khoa học Tổng hợp TP.HCM (Ảnh: Bùi Thụy Đào Nguyên / Wikimedia Commons, CC BY-SA 3.0)",
     "specialPerks": [
       "Kho tài liệu học thuật",
       "Gửi xe giá sinh viên"
@@ -104,16 +92,16 @@
         "package": "Thẻ bạn đọc theo buổi / ngày",
         "priceVnd": 0,
         "priceLabel": "Miễn phí",
-        "packageNote": "Xuất trình thẻ sinh viên hoặc CCCD đăng ký thẻ đọc nhanh tại quầy"
+        "packageNote": "Xuất trình thẻ sinh viên hoặc CCCD để đăng ký đọc tại chỗ"
       },
       {
-        "package": "Thẻ sử dụng cả năm",
+        "package": "Thẻ bạn đọc cả năm",
         "priceVnd": 40000,
         "priceLabel": "40.000đ / năm",
         "packageNote": "Mượn tài liệu về nhà và dùng phòng đọc máy lạnh toàn thời gian"
       }
     ],
-    "peakHoursNote": "09:00 – 11:30 & 14:00 – 17:00 các ngày cuối tuần trước kỳ thi",
+    "peakHoursNote": "09:00 – 11:30 & 14:00 – 16:30 các ngày cuối tuần trước kỳ thi",
     "minSessionPriceVnd": 0,
     "branches": [
       {
@@ -122,8 +110,8 @@
         "district": "Quận 1",
         "nearCampus": "Gần ĐH KHXH&NV / ĐH Sài Gòn",
         "address": "69 Lý Tự Trọng, P. Bến Thành, Quận 1, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=69+Ly+Tu+Trong+Quan+1+TPHCM",
-        "openHours": "07:30 – 21:00",
+        "googleMapsUrl": "https://maps.google.com/?q=Thu+vien+Khoa+hoc+Tong+hop+69+Ly+Tu+Trong+Quan+1+TPHCM",
+        "openHours": "T2–T5: 07:30 – 19:00 · T7–CN: 09:00 – 17:00 (Nghỉ T6)",
         "openType": "regular",
         "contact": "(028) 3822 5055",
         "outletsLevel": "most_tables",
@@ -134,112 +122,59 @@
     "status": "approved"
   },
   {
-    "id": "silent-leaf-study-cafe",
-    "name": "Silent Leaf Study Cafe",
-    "spaceModel": "study_cafe",
-    "websiteUrl": "https://silentleaf.vn",
-    "image": "assets/img/study-cafe.svg",
-    "imageCaption": "Không gian tách biệt khu yên tĩnh và khu thảo luận nhóm",
+    "id": "thu-vien-trung-tam-dhqg",
+    "name": "Thư viện Trung tâm ĐHQG-HCM",
+    "spaceModel": "library",
+    "websiteUrl": "https://www.vnulib.edu.vn",
+    "image": "assets/img/thu-vien-trung-tam-dhqg.jpg",
+    "imageCaption": "Ảnh minh họa khu tự học và phòng thảo luận nhóm tại Làng Đại học ĐHQG-HCM",
     "specialPerks": [
-      "Trà & nước lọc tự pha",
-      "Kệ đọc sách miễn phí"
+      "Phòng máy tra cứu",
+      "Kho giáo trình ĐHQG",
+      "Phòng thảo luận nhóm"
     ],
-    "quietPolicy": "Tầng 2 dành riêng cho cá nhân đọc sách và làm bài, bật nhạc không lời âm lượng nhỏ; tầng 1 nhận nhóm thảo luận tối đa 6 người.",
+    "quietPolicy": "Khu vực phòng đọc yên tĩnh yêu cầu tắt âm thiết bị và giữ trật tự; sinh viên cần thảo luận nhóm đăng ký phòng nhóm riêng tại quầy.",
     "pricingPackages": [
       {
-        "package": "Gói đồ uống tiêu chuẩn (Không giới hạn giờ)",
-        "priceVnd": 45000,
-        "priceLabel": "45.000đ / buổi",
-        "packageNote": "Gồm 1 phần nước tự chọn, ngồi học tối đa 5 giờ không phụ thu"
+        "package": "Sinh viên hệ thống ĐHQG-HCM",
+        "priceVnd": 0,
+        "priceLabel": "Miễn phí",
+        "packageNote": "Sử dụng thẻ sinh viên để ra vào và học tại cả 2 cơ sở"
       },
       {
-        "package": "Bàn nhóm tầng 1 (4–6 người)",
-        "priceVnd": 55000,
-        "priceLabel": "55.000đ / người",
-        "packageNote": "Bao gồm nước uống và bảng ghi chú nhỏ đặt bàn"
+        "package": "Sinh viên trường ngoài (tham khảo)",
+        "priceVnd": 15000,
+        "priceLabel": "15.000đ / ngày",
+        "packageNote": "Đăng ký tại sảnh tiếp đón kèm CCCD / thẻ sinh viên"
       }
     ],
-    "peakHoursNote": "14:30 – 18:00 thứ 6 đến Chủ nhật",
-    "minSessionPriceVnd": 45000,
+    "peakHoursNote": "08:30 – 11:00 & 13:30 – 16:30 mùa ôn thi cuối kỳ",
+    "minSessionPriceVnd": 0,
     "branches": [
       {
-        "branchId": "q3",
-        "branchName": "Cơ sở Quận 3",
-        "district": "Quận 3",
-        "nearCampus": "Cách ĐH Kinh tế UEH 500m",
-        "address": "42 Trần Quốc Thảo, P. Võ Thị Sáu, Quận 3, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=42+Tran+Quoc+Thao+Quan+3+TPHCM",
-        "openHours": "08:00 – 22:30",
-        "openType": "late_night",
-        "contact": "0912 456 789",
-        "outletsLevel": "wall_only",
-        "groupSupport": true,
-        "groupCapacity": "4–6 người"
-      }
-    ],
-    "surveyUpdatedAt": "2026-11",
-    "status": "approved"
-  },
-  {
-    "id": "the-nest-study-hub",
-    "name": "The Nest Study Hub",
-    "spaceModel": "study_hub",
-    "websiteUrl": "https://theneststudy.vn",
-    "image": "assets/img/study-hub.svg",
-    "imageCaption": "Cabin tự học có vách ngăn và dịch vụ mượn màn hình rời",
-    "specialPerks": [
-      "Mượn màn hình phụ 24 inch",
-      "Nước lọc & cà phê phin miễn phí",
-      "Khu chợp mắt trưa"
-    ],
-    "quietPolicy": "Toàn bộ khu vực cabin áp dụng quy chuẩn thư viện yên tĩnh; cuộc gọi điện thoại hoặc họp trực tuyến thực hiện tại Phone Booth cách âm.",
-    "pricingPackages": [
-      {
-        "package": "Cabin cá nhân theo giờ",
-        "priceVnd": 28000,
-        "priceLabel": "28.000đ / giờ",
-        "packageNote": "Ghế công thái học, đèn chống cận điều chỉnh 3 mức sáng"
-      },
-      {
-        "package": "Gói 4 giờ tập trung",
-        "priceVnd": 50000,
-        "priceLabel": "50.000đ / buổi",
-        "packageNote": "Tặng kèm 1 lượt mượn màn hình phụ hoặc cáp chuyển HDMI/Type-C"
-      },
-      {
-        "package": "Gói học xuyên đêm (22:00 – 07:00)",
-        "priceVnd": 79000,
-        "priceLabel": "79.000đ / đêm",
-        "packageNote": "Áp dụng tại cơ sở Tân Bình 24/7, kèm chăn mỏng & nước nóng"
-      }
-    ],
-    "peakHoursNote": "19:00 – 23:00 (đặc biệt khu chạy đồ án CNTT)",
-    "minSessionPriceVnd": 50000,
-    "branches": [
-      {
-        "branchId": "tan-binh",
-        "branchName": "Cơ sở Tân Bình",
-        "district": "Tân Bình",
-        "nearCampus": "Gần ĐH Tài chính - Marketing / HV Hàng không",
-        "address": "89 Hoàng Văn Thụ, P.8, Tân Bình, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=89+Hoang+Van+Thu+Tan+Binh+TPHCM",
-        "openHours": "Mở cửa 24/7",
-        "openType": "24h",
-        "contact": "0938 220 118",
+        "branchId": "lang-dh",
+        "branchName": "Trụ sở chính (Làng ĐH)",
+        "district": "Thủ Đức",
+        "nearCampus": "Trung tâm Làng ĐH: Bách Khoa, KHTN, CNTT",
+        "address": "Đường Võ Trường Toản, Khu đô thị ĐHQG-HCM, P. Linh Xuân, TP. Thủ Đức",
+        "googleMapsUrl": "https://maps.google.com/?q=Thu+vien+Trung+tam+DHQG+HCM+Vo+Truong+Toan+Thu+Duc",
+        "openHours": "T2–T7: 08:00 – 18:00",
+        "openType": "regular",
+        "contact": "(028) 3724 2181",
         "outletsLevel": "all_tables",
         "groupSupport": true,
-        "groupCapacity": "4–10 người"
+        "groupCapacity": "6–10 người"
       },
       {
-        "branchId": "phu-nhuan",
-        "branchName": "Cơ sở Phú Nhuận",
-        "district": "Phú Nhuận",
-        "nearCampus": "Gần ĐH Công nghiệp / ĐH Mở",
-        "address": "210 Phan Xích Long, P.2, Phú Nhuận, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=210+Phan+Xich+Long+Phu+Nhuan+TPHCM",
-        "openHours": "07:00 – 23:30",
-        "openType": "late_night",
-        "contact": "0938 220 119",
+        "branchId": "ktx-khu-b",
+        "branchName": "Chi nhánh KTX Khu B",
+        "district": "Thủ Đức",
+        "nearCampus": "Khu KTX Khu B ĐHQG",
+        "address": "Tòa nhà C1-C2, Ký túc xá Khu B ĐHQG-HCM, TP. Thủ Đức",
+        "googleMapsUrl": "https://maps.google.com/?q=Thu+vien+Trung+tam+DHQG+KTX+Khu+B",
+        "openHours": "T2–T6: 14:00 – 21:00 · T7–CN: 08:00 – 16:00",
+        "openType": "regular",
+        "contact": "(028) 3724 2181",
         "outletsLevel": "all_tables",
         "groupSupport": true,
         "groupCapacity": "4–8 người"
@@ -249,93 +184,234 @@
     "status": "approved"
   },
   {
-    "id": "thu-vien-trung-tam-dhqg",
-    "name": "Thư viện Trung tâm ĐHQG TP.HCM",
-    "spaceModel": "library",
-    "websiteUrl": "https://vnulib.edu.vn",
-    "image": "assets/img/library.svg",
-    "imageCaption": "Khu tự học và phòng thảo luận nhóm sinh viên tại Làng Đại học",
+    "id": "think-in-a-box",
+    "name": "Think in a Box",
+    "spaceModel": "study_hub",
+    "websiteUrl": "https://www.facebook.com/thinkinabox",
+    "image": "assets/img/think-in-a-box.jpg",
+    "imageCaption": "Ảnh minh họa không gian tự học & phòng họp nhóm tại Think in a Box",
     "specialPerks": [
-      "Phòng máy tra cứu",
-      "Kho giáo trình ĐHQG"
+      "Bảng trắng & máy chiếu",
+      "Nước lọc miễn phí",
+      "Phòng họp nhóm cách âm"
     ],
-    "quietPolicy": "Tầng 2–3 là khu vực tự học yên tĩnh tuyệt đối; khu tầng 1 cho phép đăng ký phòng thảo luận nhóm trước tại quầy lễ tân.",
+    "quietPolicy": "Khu vực làm việc chung giữ yên tĩnh cho cá nhân tự học; các buổi thảo luận đồ án hoặc workshop được bố trí trong phòng họp nhóm khép kín.",
     "pricingPackages": [
       {
-        "package": "Sinh viên hệ thống ĐHQG",
-        "priceVnd": 0,
-        "priceLabel": "Miễn phí",
-        "packageNote": "Quét thẻ sinh viên trực tiếp tại cổng kiểm soát ra vào"
+        "package": "Khu tự học chung (kèm nước)",
+        "priceVnd": 50000,
+        "priceLabel": "50.000đ / buổi",
+        "packageNote": "Tham khảo cho chỗ ngồi cá nhân tại khu chung, có wifi & ổ cắm đầy đủ"
       },
       {
-        "package": "Sinh viên trường ngoài (vé ngày)",
-        "priceVnd": 15000,
-        "priceLabel": "15.000đ / ngày",
-        "packageNote": "Đăng ký tại sảnh trệt bằng CCCD/thẻ sinh viên để sử dụng cả ngày"
+        "package": "Phòng họp nhóm riêng (bảng trắng & máy chiếu)",
+        "priceVnd": 150000,
+        "priceLabel": "150.000đ / giờ",
+        "packageNote": "Phù hợp nhóm 4–12 người họp đồ án, thuyết trình thử"
       }
     ],
-    "peakHoursNote": "08:30 – 11:00 & 13:30 – 16:30 mùa ôn thi cuối kỳ",
-    "minSessionPriceVnd": 0,
+    "peakHoursNote": "13:30 – 17:30 các ngày trong tuần & cuối tuần",
+    "minSessionPriceVnd": 50000,
     "branches": [
       {
-        "branchId": "thu-duc-dhqg",
-        "branchName": "Khu Đô thị ĐHQG Thủ Đức",
-        "district": "Thủ Đức",
-        "nearCampus": "Trung tâm Làng ĐH (Bách Khoa, KHTN, CNTT)",
-        "address": "Khu phố 6, P. Linh Trung, TP. Thủ Đức, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=Thu+vien+Trung+tam+DHQG+TPHCM",
-        "openHours": "07:30 – 20:30",
+        "branchId": "q1",
+        "branchName": "Cơ sở Nguyễn Văn Thủ (Q.1)",
+        "district": "Quận 1",
+        "nearCampus": "Gần ĐH KHXH&NV / ĐH Kinh tế",
+        "address": "116 Nguyễn Văn Thủ, P. Đa Kao, Quận 1, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Think+in+a+Box+116+Nguyen+Van+Thu+Quan+1+TPHCM",
+        "openHours": "08:00 – 22:00",
         "openType": "regular",
-        "contact": "(028) 3724 2181",
+        "contact": "0968 797 996",
         "outletsLevel": "all_tables",
         "groupSupport": true,
-        "groupCapacity": "6–10 người"
+        "groupCapacity": "4–12 người"
       }
     ],
     "surveyUpdatedAt": "2026-12",
     "status": "approved"
   },
   {
-    "id": "focus-desk-24h",
-    "name": "Focus Desk 24/7 Co-Study",
+    "id": "chidori-coffee-in-bed",
+    "name": "Chidori — Coffee in Bed & Study Box",
     "spaceModel": "study_hub",
-    "websiteUrl": "https://focusdesk24h.vn",
-    "image": "assets/img/study-hub.svg",
-    "imageCaption": "Khu bàn đứng chống mỏi và phòng tự học mở suốt 24/7",
+    "websiteUrl": "https://chidori.vn",
+    "image": "assets/img/chidori-coffee-in-bed.jpg",
+    "imageCaption": "Ảnh minh họa không gian Study Box & Café Space tại Chidori",
     "specialPerks": [
-      "Free ChatGPT Plus",
-      "Bàn đứng chống mỏi lưng",
-      "Tủ đồ cá nhân"
+      "Cabin Study Box riêng tư",
+      "Chỗ ngả lưng nghỉ trưa",
+      "Đèn bàn cá nhân"
     ],
-    "quietPolicy": "Camera & nhân viên trực hỗ trợ nhắc nhở độ ồn 24/7; tách riêng khu bàn đứng gõ phím nhanh và khu vách ngăn yên tĩnh.",
+    "quietPolicy": "Không gian theo phong cách Nhật tối giản, giữ âm lượng nhỏ toàn quán; các cabin Study Box và phòng nằm tách biệt đảm bảo sự riêng tư khi học bài.",
     "pricingPackages": [
       {
-        "package": "Gói 4 giờ bất kỳ",
+        "package": "Café Space / Study Box (gọi nước)",
         "priceVnd": 55000,
         "priceLabel": "55.000đ / buổi",
-        "packageNote": "Dùng kèm tài khoản AI hỗ trợ học tập tại quầy"
+        "packageNote": "Mức tham khảo gọi 1 đồ uống, ngồi học tập trung tại bàn/box riêng"
       },
       {
-        "package": "Combo 24 giờ không giới hạn",
-        "priceVnd": 99000,
-        "priceLabel": "99.000đ / 24h",
-        "packageNote": "Tặng tủ locker gửi laptop cá nhân khi ra ngoài ăn uống"
+        "package": "Combo Coffee in Bed (2–4 giờ)",
+        "priceVnd": 150000,
+        "priceLabel": "150.000đ / gói",
+        "packageNote": "Kèm giường nằm nghỉ ngơi, đèn học và đồ uống tùy chi nhánh"
       }
     ],
-    "peakHoursNote": "20:00 – 02:00 (sinh viên chạy deadline đêm)",
+    "peakHoursNote": "14:00 – 19:00 thứ 6 đến Chủ nhật",
     "minSessionPriceVnd": 55000,
     "branches": [
       {
-        "branchId": "binh-thanh-d2",
-        "branchName": "Cơ sở Nguyễn Gia Trí",
+        "branchId": "su-van-hanh",
+        "branchName": "Cơ sở Sư Vạn Hạnh (Q.10)",
+        "district": "Quận 10",
+        "nearCampus": "Gần ĐH HUFLIT / ĐH Bách Khoa",
+        "address": "796/2A Sư Vạn Hạnh, Quận 10, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Chidori+796/2A+Su+Van+Hanh+Quan+10+TPHCM",
+        "openHours": "08:00 – 23:00",
+        "openType": "late_night",
+        "contact": "Xem trên chidori.vn",
+        "outletsLevel": "all_tables",
+        "groupSupport": true,
+        "groupCapacity": "2–4 người"
+      },
+      {
+        "branchId": "vo-oanh",
+        "branchName": "Cơ sở Võ Oanh (Bình Thạnh)",
         "district": "Bình Thạnh",
-        "nearCampus": "Cách ĐH HUTECH & Ngoại thương 300m",
-        "address": "74 Nguyễn Gia Trí, P.25, Bình Thạnh, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=74+Nguyen+Gia+Tri+Binh+Thanh+TPHCM",
+        "nearCampus": "Gần ĐH GTVT / HUTECH",
+        "address": "66 Võ Oanh, Bình Thạnh, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Chidori+66+Vo+Oanh+Binh+Thanh+TPHCM",
+        "openHours": "08:00 – 23:00",
+        "openType": "late_night",
+        "contact": "Xem trên chidori.vn",
+        "outletsLevel": "all_tables",
+        "groupSupport": true,
+        "groupCapacity": "2–4 người"
+      },
+      {
+        "branchId": "hoa-cau",
+        "branchName": "Cơ sở Hoa Cau (Phú Nhuận)",
+        "district": "Phú Nhuận",
+        "nearCampus": "Gần ĐH Công nghiệp / ĐH Mở",
+        "address": "6 Hoa Cau, Phú Nhuận, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Chidori+6+Hoa+Cau+Phu+Nhuan+TPHCM",
+        "openHours": "08:00 – 23:00",
+        "openType": "late_night",
+        "contact": "Xem trên chidori.vn",
+        "outletsLevel": "all_tables",
+        "groupSupport": true,
+        "groupCapacity": "2–4 người"
+      }
+    ],
+    "surveyUpdatedAt": "2026-12",
+    "status": "approved"
+  },
+  {
+    "id": "the-workstation-coffee",
+    "name": "The Workstation Coffee",
+    "spaceModel": "study_cafe",
+    "websiteUrl": "",
+    "image": "assets/img/the-workstation-coffee.jpg",
+    "imageCaption": "Ảnh minh họa không gian nhiều tầng làm việc & học tập tại The Workstation Coffee",
+    "specialPerks": [
+      "Thang máy nhiều tầng",
+      "Gửi xe miễn phí",
+      "Nước lọc miễn phí"
+    ],
+    "quietPolicy": "Thiết kế theo mô hình coworking cafe với nhiều tầng bố trí bàn cao tiêu chuẩn ngồi laptop lâu; tách biệt rõ khu bàn đơn yên tĩnh và bàn dài làm nhóm.",
+    "pricingPackages": [
+      {
+        "package": "Đồ uống tiêu chuẩn (ngồi học thoải mái)",
+        "priceVnd": 45000,
+        "priceLabel": "45.000đ / buổi",
+        "packageNote": "Mức giá tham khảo 40.000đ – 70.000đ/món, gửi xe miễn phí"
+      }
+    ],
+    "peakHoursNote": "13:30 – 18:00 & 19:00 – 22:00 (khu Hàng Xanh)",
+    "minSessionPriceVnd": 45000,
+    "branches": [
+      {
+        "branchId": "binh-thanh",
+        "branchName": "Cơ sở Điện Biên Phủ (Bình Thạnh)",
+        "district": "Bình Thạnh",
+        "nearCampus": "Gần ngã tư Hàng Xanh / ĐH HUTECH / GTVT",
+        "address": "449 Điện Biên Phủ, P.25, Bình Thạnh, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=The+Workstation+Coffee+449+Dien+Bien+Phu+Binh+Thanh+TPHCM",
+        "openHours": "07:00 – 23:00",
+        "openType": "late_night",
+        "contact": "Xem trên Google Maps",
+        "outletsLevel": "all_tables",
+        "groupSupport": true,
+        "groupCapacity": "4–8 người"
+      }
+    ],
+    "surveyUpdatedAt": "2026-11",
+    "status": "approved"
+  },
+  {
+    "id": "three-oclock-24h",
+    "name": "Three O'Clock (24/7)",
+    "spaceModel": "study_cafe",
+    "websiteUrl": "https://threeoclock.vn",
+    "image": "assets/img/three-oclock-24h.jpg",
+    "imageCaption": "Ảnh minh họa không gian cà phê học bài xuyên đêm 24/7 tại Three O'Clock",
+    "specialPerks": [
+      "Mở xuyên đêm 24/7",
+      "Nhiều tầng tách khu học",
+      "Wifi tốc độ cao"
+    ],
+    "quietPolicy": "Tầng trên bố trí bàn dài và ghế cao chuyên cho sinh viên học bài, chạy deadline xuyên đêm; tầng trệt ưu tiên khách gọi món và trò chuyện ngắn.",
+    "pricingPackages": [
+      {
+        "package": "Đồ uống tiêu chuẩn (24/7)",
+        "priceVnd": 45000,
+        "priceLabel": "45.000đ / buổi",
+        "packageNote": "Mức giá tham khảo theo menu đồ uống, ngồi học không giới hạn giờ"
+      }
+    ],
+    "peakHoursNote": "20:00 – 02:00 mùa thi giữa kỳ & cuối kỳ",
+    "minSessionPriceVnd": 45000,
+    "branches": [
+      {
+        "branchId": "nguyen-gia-tri",
+        "branchName": "Cơ sở Nguyễn Gia Trí (Bình Thạnh)",
+        "district": "Bình Thạnh",
+        "nearCampus": "Gần ĐH HUTECH / Ngoại thương FTU",
+        "address": "26–28 Nguyễn Gia Trí, P.25, Bình Thạnh, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Three+O+Clock+26+Nguyen+Gia+Tri+Binh+Thanh+TPHCM",
         "openHours": "Mở cửa 24/7",
         "openType": "24h",
-        "contact": "0966 801 247",
-        "outletsLevel": "all_tables",
+        "contact": "Xem trên threeoclock.vn",
+        "outletsLevel": "most_tables",
+        "groupSupport": true,
+        "groupCapacity": "4–6 người"
+      },
+      {
+        "branchId": "tran-hung-dao",
+        "branchName": "Cơ sở Trần Hưng Đạo (Q.5)",
+        "district": "Quận 5",
+        "nearCampus": "Gần ĐH KHTN / ĐH Sư phạm",
+        "address": "771 Trần Hưng Đạo, P.1, Quận 5, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Three+O+Clock+771+Tran+Hung+Dao+Quan+5+TPHCM",
+        "openHours": "Mở cửa 24/7",
+        "openType": "24h",
+        "contact": "Xem trên threeoclock.vn",
+        "outletsLevel": "most_tables",
+        "groupSupport": true,
+        "groupCapacity": "4–6 người"
+      },
+      {
+        "branchId": "ho-tung-mau",
+        "branchName": "Cơ sở Hồ Tùng Mậu (Q.1)",
+        "district": "Quận 1",
+        "nearCampus": "Gần ĐH Ngân hàng / UEH",
+        "address": "50 Hồ Tùng Mậu, P. Bến Nghé, Quận 1, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Three+O+Clock+50+Ho+Tung+Mau+Quan+1+TPHCM",
+        "openHours": "Mở cửa 24/7",
+        "openType": "24h",
+        "contact": "Xem trên threeoclock.vn",
+        "outletsLevel": "most_tables",
         "groupSupport": true,
         "groupCapacity": "4–6 người"
       }
@@ -344,90 +420,43 @@
     "status": "approved"
   },
   {
-    "id": "an-nhien-study-cafe",
-    "name": "An Nhiên Study Cafe (Khu yên tĩnh tầng 2)",
+    "id": "nha-nam-books-coffee",
+    "name": "Nhã Nam Books N' Coffee",
     "spaceModel": "study_cafe",
-    "websiteUrl": "",
-    "image": "assets/img/study-cafe.svg",
-    "imageCaption": "Không gian học tầng 2 tách biệt hoàn toàn với quầy pha chế tầng trệt",
+    "websiteUrl": "https://nhanam.vn",
+    "image": "assets/img/nha-nam-books-coffee.jpg",
+    "imageCaption": "Ảnh minh họa không gian cà phê sách gỗ yên tĩnh tại Nhã Nam Books N' Coffee",
     "specialPerks": [
-      "Nước lọc miễn phí",
-      "Gửi xe không phụ thu"
+      "Đọc sách tại chỗ miễn phí",
+      "Không gian gỗ yên tĩnh"
     ],
-    "quietPolicy": "Tầng trệt phục vụ khách uống cà phê thông thường; toàn bộ tầng 2 lắp cửa kính cách âm dành riêng cho học tập im lặng.",
+    "quietPolicy": "Mô hình cà phê sách với kệ sách lớn và tông gỗ trầm; khuyến khích giữ trật tự khi đọc sách, tự học cá nhân.",
     "pricingPackages": [
       {
-        "package": "Nước uống vào khu tự học tầng 2",
-        "priceVnd": 40000,
-        "priceLabel": "40.000đ / buổi",
-        "packageNote": "Giá sinh viên cố định mọi món trà/cà phê cơ bản, ngồi học thoải mái"
+        "package": "Đồ uống đọc sách / tự học",
+        "priceVnd": 45000,
+        "priceLabel": "45.000đ / buổi",
+        "packageNote": "Đọc sách tại chỗ miễn phí theo menu đồ uống của quán"
       }
     ],
-    "peakHoursNote": "13:30 – 17:00 các ngày trong tuần",
-    "minSessionPriceVnd": 40000,
+    "peakHoursNote": "09:00 – 11:30 & 14:30 – 17:30 cuối tuần",
+    "minSessionPriceVnd": 45000,
     "branches": [
       {
-        "branchId": "q10-nguyen-tri-phuong",
-        "branchName": "Cơ sở Nguyễn Tri Phương",
-        "district": "Quận 10",
-        "nearCampus": "Cách ĐH Kinh tế UEH Cơ sở B 250m",
-        "address": "312 Nguyễn Tri Phương, P.4, Quận 10, TP.HCM",
-        "googleMapsUrl": "https://maps.google.com/?q=312+Nguyen+Tri+Phuong+Quan+10+TPHCM",
-        "openHours": "07:30 – 22:00",
+        "branchId": "binh-thanh-d5",
+        "branchName": "Cơ sở Đường D5 (Bình Thạnh)",
+        "district": "Bình Thạnh",
+        "nearCampus": "Gần ĐH Ngoại thương FTU / GTVT",
+        "address": "24A Đường D5, P.25, Bình Thạnh, TP.HCM",
+        "googleMapsUrl": "https://maps.google.com/?q=Nha+Nam+Books+N+Coffee+24A+Duong+D5+Binh+Thanh+TPHCM",
+        "openHours": "07:00 – 22:00",
         "openType": "regular",
-        "contact": "0903 771 540",
-        "outletsLevel": "most_tables",
+        "contact": "(028) 3510 6778",
+        "outletsLevel": "wall_only",
         "groupSupport": false
       }
     ],
     "surveyUpdatedAt": "2026-10",
-    "status": "approved"
-  },
-  {
-    "id": "owl-house-study",
-    "name": "Owl House Study & Chill",
-    "spaceModel": "study_cafe",
-    "websiteUrl": "https://owlhousestudy.vn",
-    "image": "assets/img/study-cafe.svg",
-    "imageCaption": "Khu học bài xuyên đêm có đèn bàn riêng và phòng nhóm tầng 3",
-    "specialPerks": [
-      "Trà thảo mộc & nước lọc miễn phí",
-      "Đèn bàn học riêng"
-    ],
-    "quietPolicy": "Từ sau 21:00 giảm ánh sáng chung, bật đèn bàn đọc sách tại từng chỗ ngồi; tầng 3 có 2 phòng họp nhóm khép kín.",
-    "pricingPackages": [
-      {
-        "package": "Gói tự học sáng / chiều",
-        "priceVnd": 48000,
-        "priceLabel": "48.000đ / buổi",
-        "packageNote": "Đã bao gồm 1 đồ uống và trà thảo mộc refill"
-      },
-      {
-        "package": "Gói Cú đêm (22:00 – 06:00)",
-        "priceVnd": 65000,
-        "priceLabel": "65.000đ / đêm",
-        "packageNote": "Không phụ thu qua đêm, chỗ ngồi êm hỗ trợ nghỉ ngắn"
-      }
-    ],
-    "peakHoursNote": "21:30 – 01:30 trước tuần thi giữa kỳ & cuối kỳ",
-    "minSessionPriceVnd": 48000,
-    "branches": [
-      {
-        "branchId": "thu-duc-hoang-dieu-2",
-        "branchName": "Cơ sở Hoàng Diệu 2",
-        "district": "Thủ Đức",
-        "nearCampus": "Gần ĐH Ngân hàng & ĐH SPKT",
-        "address": "102 Hoàng Diệu 2, P. Linh Chiểu, TP. Thủ Đức",
-        "googleMapsUrl": "https://maps.google.com/?q=102+Hoang+Dieu+2+Thu+Duc+TPHCM",
-        "openHours": "Mở cửa 24/7",
-        "openType": "24h",
-        "contact": "0945 612 908",
-        "outletsLevel": "all_tables",
-        "groupSupport": true,
-        "groupCapacity": "4–6 người"
-      }
-    ],
-    "surveyUpdatedAt": "2026-12",
     "status": "approved"
   }
 ]
