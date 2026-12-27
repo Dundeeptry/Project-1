@@ -106,7 +106,7 @@
     if (els.approvedSub) {
       els.approvedSub.textContent = isAdmin
         ? 'Thêm mới, sửa giá/giờ mở cửa/website hoặc xóa địa điểm khỏi danh sách công khai.'
-        : 'Cập nhật giá tham khảo, giờ mở cửa và website chính thức của địa điểm.';
+        : 'Cập nhật giá tham khảo, giờ mở cửa, website hoặc xóa địa điểm đã đóng cửa.';
     }
     if (els.rejectedSub) {
       els.rejectedSub.textContent = isAdmin
@@ -122,7 +122,7 @@
     els.sessionEmail.textContent = session.email;
     els.sessionDesc.textContent = isAdmin
       ? 'Toàn quyền kiểm duyệt, thêm/xóa địa điểm, khôi phục bản ghi và quản lý tài khoản Mod.'
-      : 'Được phép duyệt/từ chối Pending và cập nhật giá, giờ mở cửa, website của địa điểm.';
+      : 'Được phép duyệt/từ chối Pending, cập nhật thông tin và xóa địa điểm ngừng hoạt động.';
 
     els.openAddSpaceBtn.hidden = !store.can(session.role, 'create_space');
     els.resetDemoBtn.hidden = !store.can(session.role, 'reset_demo');

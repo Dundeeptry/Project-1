@@ -38,6 +38,7 @@
       'approve_pending',
       'reject_pending',
       'edit_space',
+      'delete_space',
     ]),
     admin: new Set([
       'view_dashboard',

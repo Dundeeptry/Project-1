@@ -37,7 +37,7 @@ const store = StoreModule.createStore(mem, jsonSpaces);
 assert.equal(store.can('mod', 'approve_pending'), true);
 assert.equal(store.can('mod', 'reject_pending'), true);
 assert.equal(store.can('mod', 'edit_space'), true);
-assert.equal(store.can('mod', 'delete_space'), false);
+assert.equal(store.can('mod', 'delete_space'), true);
 assert.equal(store.can('mod', 'restore_rejected'), false);
 assert.equal(store.can('mod', 'manage_mods'), false);
 assert.equal(store.can('admin', 'delete_space'), true);
@@ -137,20 +137,20 @@ const rejItem = store.rejectPending('mod', secondPending.id, 'Không đạt chu�
 assert.equal(rejItem.rejectReason, 'Không đạt chuẩn yên tĩnh');
 assert.equal(store.getRejected().some(r => r.id === secondPending.id), true);
 
-// 2g. Mod can edit price/hours, cannot delete or restore
+// 2g. Mod can edit price/hours and delete closed spaces, cannot create/restore/manage mods
 store.updateSpace('mod', approvedSpace.id, { minSessionPriceVnd: 49000, openHours: 'Mở cửa 24/7' });
 const updated = store.getApproved().find(s => s.id === approvedSpace.id);
 assert.equal(updated.minSessionPriceVnd, 49000);
 assert.equal(updated.branches[0].openType, '24h');
 
-assert.throws(() => store.deleteSpace('mod', approvedSpace.id), /Không có quyền/);
+assert.throws(() => store.createApprovedSpace('mod', { name: 'Y', address: 'TP.HCM' }), /Không có quyền/);
 assert.throws(() => store.restoreRejected('mod', rejItem.id), /Không có quyền/);
 assert.throws(() => store.addMod('mod', { name: 'X', email: 'x@edu.vn' }), /Không có quyền/);
 
-// 2h. Admin delete cascades saved ID cleanup
+// 2h. Mod delete cascades saved ID cleanup; Admin also keeps full permissions
 store.toggleSaved(approvedSpace.id);
 assert.equal(store.isSaved(approvedSpace.id), true);
-assert.equal(store.deleteSpace('admin', approvedSpace.id), true);
+assert.equal(store.deleteSpace('mod', approvedSpace.id), true);
 assert.equal(store.isSaved(approvedSpace.id), false);
 assert.equal(store.getApproved().length, initialApprovedCount);
 

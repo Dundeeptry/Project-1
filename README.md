@@ -82,8 +82,8 @@ PRJ1/
 
 - Mở **`login.html`** (hoặc mở `index.html`, hệ thống tự chuyển về `login.html` nếu chưa đăng nhập):
   - **Sinh viên demo:** `sinhvien@student.edu.vn` / `sv1234` (hoặc chuyển tab **Đăng ký** để tạo tài khoản mới) → vào `index.html`, tự động ẩn mục `Quản trị`.
-  - **Mod demo:** `minhanh.mod@studyspot.edu.vn` / `mod123` → duyệt/từ chối `Pending` và sửa giá/giờ.
-  - **Admin demo:** `admin@studyspot.edu.vn` / `admin123` → toàn quyền (gồm thêm/xóa địa điểm, khôi phục bản ghi, quản lý Mod).
+  - **Mod demo:** `minhanh.mod@studyspot.edu.vn` / `mod123` → duyệt/từ chối `Pending`, sửa giá/giờ và xóa địa điểm đã đóng cửa.
+  - **Admin demo:** `admin@studyspot.edu.vn` / `admin123` → toàn quyền (gồm thêm mới trực tiếp, khôi phục bản ghi, quản lý Mod).
   - **`index.html`:** Tìm kiếm tiếng Việt không dấu, lọc theo mô hình/giờ mở cửa/tiện ích, sắp xếp và lưu/bỏ lưu địa điểm.
   - **`detail.html?id=...`:** Xem chi tiết đúng từng quán trong 8 địa điểm có thật tại TP.HCM (`Ways Station Hub`, `Thư viện Khoa học Tổng hợp TP.HCM`, `Thư viện Trung tâm ĐHQG-HCM`, `Think in a Box`, `Chidori — Coffee in Bed & Study Box`, `The Workstation Coffee`, `Three O'Clock (24/7)`, `Nhã Nam Books N' Coffee`), đổi cơ sở mượt và mở website chính thức / Google Maps.
   - **`contribute.html`:** Gửi đề xuất mới vào hàng đợi `Pending` (HTML5 validation + tự khóa giờ khi chọn 24/7).
